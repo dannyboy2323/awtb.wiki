@@ -8,4 +8,4 @@
 
 > `const` **env**: `Readonly`\<\{ `BLOB_READ_WRITE_TOKEN`: `string`; `KV_REST_API_TOKEN`: `string`; `KV_REST_API_URL`: `string`; `NEXT_PUBLIC_POSTHOG_HOST`: `string`; `NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN`: `string`; `NEXT_PUBLIC_SANITY_API_VERSION`: `string`; `NEXT_PUBLIC_SANITY_DATASET`: `string`; `NEXT_PUBLIC_SANITY_PROJECT_ID`: `string`; `NEXT_PUBLIC_SENTRY_DSN`: `string`; `NEXT_PUBLIC_SITE_URL`: `string`; `NODE_ENV`: `"development"` \| `"test"` \| `"production"`; `SANITY_API_READ_TOKEN`: `string`; `SANITY_WEBHOOK_SECRET`: `string`; `SENTRY_AUTH_TOKEN`: `string`; `SENTRY_ORG`: `string`; `SENTRY_PROJECT`: `string`; \}\>
 
-Defined in: [lib/env.ts:20](https://github.com/dannyboy2323/awtb/blob/719420e5029d2a98defaf9192bafe5f84b8e0bb9/lib/env.ts#L20)
+Defined in: [lib/env.ts:20](https://github.com/dannyboy2323/awtb/blob/ac41f10080d090dab900bbc498060198c5c76428/lib/env.ts#L20)
