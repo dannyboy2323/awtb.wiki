@@ -8,7 +8,7 @@
 
 > **dataAttr**(`config`): `CreateDataAttribute`\<`object` & `CreateDataAttributeProps` & `Required`\<`Pick`\<`CreateDataAttributeProps`, `"type"` \| `"id"` \| `"path"`\>\>\>
 
-Defined in: [sanity/lib/utils.ts:60](https://github.com/dannyboy2323/awtb/blob/1782773560c7be7eede0c515d36bb46f18071d96/sanity/lib/utils.ts#L60)
+Defined in: [sanity/lib/utils.ts:60](https://github.com/dannyboy2323/awtb/blob/9228856b4390f5222ea97eed7d45699ca612e1e3/sanity/lib/utils.ts#L60)
 
 ## Parameters
 
