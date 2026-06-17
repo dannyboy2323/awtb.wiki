@@ -6,9 +6,9 @@
 
 # Function: dataAttr()
 
-> **dataAttr**(`config`): `CreateDataAttribute`\<`object` & `CreateDataAttributeProps` & `Required`\<`Pick`\<`CreateDataAttributeProps`, `"id"` \| `"type"` \| `"path"`\>\>\>
+> **dataAttr**(`config`): `CreateDataAttribute`\<`object` & `CreateDataAttributeProps` & `Required`\<`Pick`\<`CreateDataAttributeProps`, `"type"` \| `"id"` \| `"path"`\>\>\>
 
-Defined in: [sanity/lib/utils.ts:60](https://github.com/dannyboy2323/awtb/blob/f2632bc750cbb2671e0ff7b329c1f26ca4609374/sanity/lib/utils.ts#L60)
+Defined in: [sanity/lib/utils.ts:60](https://github.com/dannyboy2323/awtb/blob/2309e62b2ae0cd73c0211b406fabbe37d2b94212/sanity/lib/utils.ts#L60)
 
 ## Parameters
 
@@ -18,4 +18,4 @@ Defined in: [sanity/lib/utils.ts:60](https://github.com/dannyboy2323/awtb/blob/f
 
 ## Returns
 
-`CreateDataAttribute`\<`object` & `CreateDataAttributeProps` & `Required`\<`Pick`\<`CreateDataAttributeProps`, `"id"` \| `"type"` \| `"path"`\>\>\>
+`CreateDataAttribute`\<`object` & `CreateDataAttributeProps` & `Required`\<`Pick`\<`CreateDataAttributeProps`, `"type"` \| `"id"` \| `"path"`\>\>\>
