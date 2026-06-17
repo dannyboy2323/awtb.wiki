@@ -13,6 +13,8 @@
 - [components/public/PostcardGrid](components/public/PostcardGrid/README.md)
 - [lib/edge-config](lib/edge-config/README.md)
 - [lib/env](lib/env/README.md)
+- [lib/flags](lib/flags/README.md)
+- [lib/posthog](lib/posthog/README.md)
 - [lib/redis](lib/redis/README.md)
 - [lib/utils](lib/utils/README.md)
 - [sanity/lib/api](sanity/lib/api/README.md)

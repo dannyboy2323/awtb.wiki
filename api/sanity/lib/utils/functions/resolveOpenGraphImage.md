@@ -8,7 +8,7 @@
 
 > **resolveOpenGraphImage**(`image?`, `width?`, `height?`): \{ `alt`: `string`; `height`: `number`; `url`: `string`; `width`: `number`; \} \| `undefined`
 
-Defined in: [sanity/lib/utils.ts:21](https://github.com/dannyboy2323/awtb/blob/2d393376bc58211bbe23face8f6065a6b0b0e2b0/sanity/lib/utils.ts#L21)
+Defined in: [sanity/lib/utils.ts:21](https://github.com/dannyboy2323/awtb/blob/719420e5029d2a98defaf9192bafe5f84b8e0bb9/sanity/lib/utils.ts#L21)
 
 ## Parameters
 
