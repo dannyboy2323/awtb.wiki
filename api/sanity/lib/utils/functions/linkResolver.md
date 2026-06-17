@@ -8,7 +8,7 @@
 
 > **linkResolver**(`link`): `string` \| `null`
 
-Defined in: [sanity/lib/utils.ts:33](https://github.com/dannyboy2323/awtb/blob/806cdd5202855f8a9981fda3c8a854dec7fec467/sanity/lib/utils.ts#L33)
+Defined in: [sanity/lib/utils.ts:33](https://github.com/dannyboy2323/awtb/blob/2d393376bc58211bbe23face8f6065a6b0b0e2b0/sanity/lib/utils.ts#L33)
 
 ## Parameters
 
