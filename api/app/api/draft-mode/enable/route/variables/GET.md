@@ -8,7 +8,7 @@
 
 > **GET**: (`request`) => `Promise`\<`Response`\>
 
-Defined in: [app/api/draft-mode/enable/route.ts:12](https://github.com/dannyboy2323/awtb/blob/950dce72a63e2fa0473f7c7dd06730e5fd233278/app/api/draft-mode/enable/route.ts#L12)
+Defined in: [app/api/draft-mode/enable/route.ts:12](https://github.com/dannyboy2323/awtb/blob/806cdd5202855f8a9981fda3c8a854dec7fec467/app/api/draft-mode/enable/route.ts#L12)
 
 ## Parameters
 

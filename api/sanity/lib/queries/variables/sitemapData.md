@@ -8,4 +8,4 @@
 
 > `const` **sitemapData**: "\n  \*\[\_type == \"page\" \|\| \_type == \"post\" && defined(slug.current)\] \| order(\_type asc) \{\n    \"slug\": slug.current,\n    \_type,\n    \_updatedAt,\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:60](https://github.com/dannyboy2323/awtb/blob/950dce72a63e2fa0473f7c7dd06730e5fd233278/sanity/lib/queries.ts#L60)
+Defined in: [sanity/lib/queries.ts:60](https://github.com/dannyboy2323/awtb/blob/806cdd5202855f8a9981fda3c8a854dec7fec467/sanity/lib/queries.ts#L60)

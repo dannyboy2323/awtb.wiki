@@ -14,6 +14,7 @@
 - [lib/edge-config](lib/edge-config/README.md)
 - [lib/env](lib/env/README.md)
 - [lib/redis](lib/redis/README.md)
+- [lib/utils](lib/utils/README.md)
 - [sanity/lib/api](sanity/lib/api/README.md)
 - [sanity/lib/client](sanity/lib/client/README.md)
 - [sanity/lib/demo](sanity/lib/demo/README.md)
