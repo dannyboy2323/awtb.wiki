@@ -8,4 +8,4 @@
 
 > `const` **getPageQuery**: "\n  \*\[\_type == 'page' && slug.current == $slug\]\[0\]\{\n    \_id,\n    \_type,\n    name,\n    slug,\n    heading,\n    subheading,\n    \"pageBuilder\": pageBuilder\[\]\{\n      ...,\n      \_type == \"callToAction\" =\> \{\n        ...,\n        button \{\n          ...,\n          \n  link \{\n      ...,\n      \n  \_type == \"link\" =\> \{\n    \"page\": page-\>slug.current,\n    \"post\": post-\>slug.current\n  \}\n\n      \}\n\n        \}\n      \},\n      \_type == \"infoSection\" =\> \{\n        content\[\]\{\n          ...,\n          markDefs\[\]\{\n            ...,\n            \n  \_type == \"link\" =\> \{\n    \"page\": page-\>slug.current,\n    \"post\": post-\>slug.current\n  \}\n\n          \}\n        \}\n      \},\n    \},\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:30](https://github.com/dannyboy2323/awtb/blob/ac41f10080d090dab900bbc498060198c5c76428/sanity/lib/queries.ts#L30)
+Defined in: [sanity/lib/queries.ts:30](https://github.com/dannyboy2323/awtb/blob/0672f70d92f91ba280b93a05e6bc5d46a60fc75d/sanity/lib/queries.ts#L30)

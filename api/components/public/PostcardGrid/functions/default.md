@@ -8,7 +8,7 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [components/public/PostcardGrid.tsx:20](https://github.com/dannyboy2323/awtb/blob/ac41f10080d090dab900bbc498060198c5c76428/components/public/PostcardGrid.tsx#L20)
+Defined in: [components/public/PostcardGrid.tsx:20](https://github.com/dannyboy2323/awtb/blob/0672f70d92f91ba280b93a05e6bc5d46a60fc75d/components/public/PostcardGrid.tsx#L20)
 
 ## Parameters
 
