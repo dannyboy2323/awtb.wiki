@@ -12,6 +12,7 @@
 - [components/public/DeskHero](components/public/DeskHero/README.md)
 - [components/public/PostcardGrid](components/public/PostcardGrid/README.md)
 - [lib/edge-config](lib/edge-config/README.md)
+- [lib/email](lib/email/README.md)
 - [lib/env](lib/env/README.md)
 - [lib/flags](lib/flags/README.md)
 - [lib/posthog](lib/posthog/README.md)
