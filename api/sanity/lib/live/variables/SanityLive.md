@@ -8,4 +8,4 @@
 
 > **SanityLive**: `ComponentType`\<`DefinedLiveProps`\>
 
-Defined in: [sanity/lib/live.ts:10](https://github.com/dannyboy2323/awtb/blob/3ae6aff6109ef516b081163ae3ffee1ac07ef7a1/sanity/lib/live.ts#L10)
+Defined in: [sanity/lib/live.ts:10](https://github.com/dannyboy2323/awtb/blob/450b4b561f102bed90789a2b2f99fea08a75e208/sanity/lib/live.ts#L10)
