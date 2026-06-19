@@ -8,7 +8,7 @@
 
 > `const` **showNewLandingPage**: `Flag`\<`boolean`, `any`\>
 
-Defined in: [lib/flags.ts:21](https://github.com/dannyboy2323/awtb/blob/24cae61adbd77e432371f6d98f20584eb3720b81/lib/flags.ts#L21)
+Defined in: [lib/flags.ts:21](https://github.com/dannyboy2323/awtb/blob/44a94e6eed4e7883ed92f7b6043b65b38934d4bb/lib/flags.ts#L21)
 
 Example feature flag for A/B testing the landing page.
 Replace 'show-new-landing-page' with your real flag key from PostHog.

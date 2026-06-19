@@ -8,6 +8,6 @@
 
 > `const` **allStorySlugsQuery**: "\n  \*\[\_type == \"story\" && defined(slug.current)\] \{\n    \"slug\": slug.current,\n    \"pageCount\": count(pages)\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:166](https://github.com/dannyboy2323/awtb/blob/24cae61adbd77e432371f6d98f20584eb3720b81/sanity/lib/queries.ts#L166)
+Defined in: [sanity/lib/queries.ts:166](https://github.com/dannyboy2323/awtb/blob/44a94e6eed4e7883ed92f7b6043b65b38934d4bb/sanity/lib/queries.ts#L166)
 
 All story slugs — used in generateStaticParams
