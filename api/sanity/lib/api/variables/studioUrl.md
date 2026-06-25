@@ -8,6 +8,6 @@
 
 > `const` **studioUrl**: `string`
 
-Defined in: [sanity/lib/api.ts:32](https://github.com/dannyboy2323/awtb/blob/e0892c3b13770f44a09e32d294e26cb94d2466bd/sanity/lib/api.ts#L32)
+Defined in: [sanity/lib/api.ts:32](https://github.com/dannyboy2323/awtb/blob/6625d021bf855152c5a6181b5e99ee5cf2f569a3/sanity/lib/api.ts#L32)
 
 Used to configure edit intent links, for Presentation Mode, as well as to configure where the Studio is mounted in the router.

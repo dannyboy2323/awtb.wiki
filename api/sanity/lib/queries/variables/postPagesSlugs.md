@@ -8,4 +8,4 @@
 
 > `const` **postPagesSlugs**: "\n  \*\[\_type == \"post\" && defined(slug.current)\]\n  \{\"slug\": slug.current\}\n"
 
-Defined in: [sanity/lib/queries.ts:93](https://github.com/dannyboy2323/awtb/blob/e0892c3b13770f44a09e32d294e26cb94d2466bd/sanity/lib/queries.ts#L93)
+Defined in: [sanity/lib/queries.ts:93](https://github.com/dannyboy2323/awtb/blob/6625d021bf855152c5a6181b5e99ee5cf2f569a3/sanity/lib/queries.ts#L93)
