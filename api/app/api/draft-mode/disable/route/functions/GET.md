@@ -8,7 +8,7 @@
 
 > **GET**(): `Promise`\<`NextResponse`\<`unknown`\>\>
 
-Defined in: [app/api/draft-mode/disable/route.ts:8](https://github.com/dannyboy2323/awtb/blob/81beeff98aeae85a2ebbe36db38d851d4f05a070/app/api/draft-mode/disable/route.ts#L8)
+Defined in: [app/api/draft-mode/disable/route.ts:8](https://github.com/dannyboy2323/awtb/blob/3cfd44c347bb737d8015c40b2c9a170705fa0c49/app/api/draft-mode/disable/route.ts#L8)
 
 Disables Draft Mode and redirects back to the home page.
 Visiting this route exits preview and returns to published content.

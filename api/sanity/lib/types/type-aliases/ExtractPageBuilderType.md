@@ -8,7 +8,7 @@
 
 > **ExtractPageBuilderType**\<`T`\> = `Extract`\<[`PageBuilderSection`](PageBuilderSection.md), \{ `_type`: `T`; \}\>
 
-Defined in: [sanity/lib/types.ts:4](https://github.com/dannyboy2323/awtb/blob/81beeff98aeae85a2ebbe36db38d851d4f05a070/sanity/lib/types.ts#L4)
+Defined in: [sanity/lib/types.ts:4](https://github.com/dannyboy2323/awtb/blob/3cfd44c347bb737d8015c40b2c9a170705fa0c49/sanity/lib/types.ts#L4)
 
 ## Type Parameters
 
