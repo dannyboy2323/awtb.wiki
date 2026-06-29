@@ -8,4 +8,4 @@
 
 > `const` **client**: `SanityClient`
 
-Defined in: [sanity/lib/client.ts:6](https://github.com/dannyboy2323/awtb/blob/f8a7d619655f23bbec839cc91c248e5d1e26611b/sanity/lib/client.ts#L6)
+Defined in: [sanity/lib/client.ts:6](https://github.com/dannyboy2323/awtb/blob/70d73448de4603fd46a98f14cde4272725e2f23c/sanity/lib/client.ts#L6)
