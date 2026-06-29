@@ -8,16 +8,13 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [components/public/StoryPage.tsx:87](https://github.com/dannyboy2323/awtb/blob/91a849618758c3d726f17e125a5925859ce13582/components/public/StoryPage.tsx#L87)
-
-One full journal spread — left page (panels) + right page (prose).
-Visually separated from adjacent spreads by a gap that evokes page turning.
+Defined in: [components/public/StoryPage.tsx:113](https://github.com/dannyboy2323/awtb/blob/18f89c4f2815428d2abb96c1d4750840e5f1c70f/components/public/StoryPage.tsx#L113)
 
 ## Parameters
 
 ### \_\_namedParameters
 
-`StoryPageProps`
+`StoryPageContentProps`
 
 ## Returns
 
