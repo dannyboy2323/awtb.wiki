@@ -8,7 +8,7 @@
 
 > `const` **description**: `object`[]
 
-Defined in: [sanity/lib/demo.ts:7](https://github.com/dannyboy2323/awtb/blob/18f89c4f2815428d2abb96c1d4750840e5f1c70f/sanity/lib/demo.ts#L7)
+Defined in: [sanity/lib/demo.ts:7](https://github.com/dannyboy2323/awtb/blob/c40aec56994ec051db4b98473c82382d4805513a/sanity/lib/demo.ts#L7)
 
 ## Type Declaration
 
