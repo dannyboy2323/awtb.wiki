@@ -8,7 +8,7 @@
 
 > **cn**(...`inputs`): `string`
 
-Defined in: [lib/utils.ts:4](https://github.com/dannyboy2323/awtb/blob/e588ff150e147ce78a1ce4250171461c5ad1aa61/lib/utils.ts#L4)
+Defined in: [lib/utils.ts:4](https://github.com/dannyboy2323/awtb/blob/0a843d46a7756d1bf35d64d30857d070f925e444/lib/utils.ts#L4)
 
 ## Parameters
 
