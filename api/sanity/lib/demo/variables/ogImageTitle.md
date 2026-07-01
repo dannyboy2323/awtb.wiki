@@ -8,4 +8,4 @@
 
 > `const` **ogImageTitle**: `"A Next.js Blog with a Native Authoring Experience"` = `'A Next.js Blog with a Native Authoring Experience'`
 
-Defined in: [sanity/lib/demo.ts:59](https://github.com/dannyboy2323/awtb/blob/3c3732efbb72c4617d089f1b2b60b554a0d895c9/sanity/lib/demo.ts#L59)
+Defined in: [sanity/lib/demo.ts:59](https://github.com/dannyboy2323/awtb/blob/e8cb836f049c5ca7dbd28195449ddf437dccd4c6/sanity/lib/demo.ts#L59)

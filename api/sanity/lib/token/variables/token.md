@@ -8,4 +8,4 @@
 
 > `const` **token**: `string` \| `undefined` = `process.env.SANITY_API_READ_TOKEN`
 
-Defined in: [sanity/lib/token.ts:3](https://github.com/dannyboy2323/awtb/blob/3c3732efbb72c4617d089f1b2b60b554a0d895c9/sanity/lib/token.ts#L3)
+Defined in: [sanity/lib/token.ts:3](https://github.com/dannyboy2323/awtb/blob/e8cb836f049c5ca7dbd28195449ddf437dccd4c6/sanity/lib/token.ts#L3)
