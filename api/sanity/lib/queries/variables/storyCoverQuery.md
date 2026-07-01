@@ -8,6 +8,6 @@
 
 > `const` **storyCoverQuery**: "\n  \*\[\_type == \"story\" && slug.current == $slug\]\[0\] \{\n    \_id,\n    title,\n    \"slug\": slug.current,\n    coverImage,\n    \"pageCount\": count(pages)\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:129](https://github.com/dannyboy2323/awtb/blob/34c76b5d7416f3f1b33662c5fb04b8c818fff001/sanity/lib/queries.ts#L129)
+Defined in: [sanity/lib/queries.ts:129](https://github.com/dannyboy2323/awtb/blob/580a9be31308333e1da4d0a52f744cddf62d2b42/sanity/lib/queries.ts#L129)
 
 Story cover page data
