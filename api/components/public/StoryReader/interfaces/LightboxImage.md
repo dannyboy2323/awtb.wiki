@@ -6,7 +6,7 @@
 
 # Interface: LightboxImage
 
-Defined in: [components/public/StoryReader.tsx:35](https://github.com/dannyboy2323/awtb/blob/db4dff3bd24aaa50f53f6f86c8aab69b32d0b5e1/components/public/StoryReader.tsx#L35)
+Defined in: [components/public/StoryReader.tsx:35](https://github.com/dannyboy2323/awtb/blob/a16e2d17dba2fbd3b954007169b8a2c8ec324b9c/components/public/StoryReader.tsx#L35)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [components/public/StoryReader.tsx:35](https://github.com/dannyboy23
 
 > **alt**: `string`
 
-Defined in: [components/public/StoryReader.tsx:37](https://github.com/dannyboy2323/awtb/blob/db4dff3bd24aaa50f53f6f86c8aab69b32d0b5e1/components/public/StoryReader.tsx#L37)
+Defined in: [components/public/StoryReader.tsx:37](https://github.com/dannyboy2323/awtb/blob/a16e2d17dba2fbd3b954007169b8a2c8ec324b9c/components/public/StoryReader.tsx#L37)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [components/public/StoryReader.tsx:37](https://github.com/dannyboy23
 
 > **height**: `number`
 
-Defined in: [components/public/StoryReader.tsx:39](https://github.com/dannyboy2323/awtb/blob/db4dff3bd24aaa50f53f6f86c8aab69b32d0b5e1/components/public/StoryReader.tsx#L39)
+Defined in: [components/public/StoryReader.tsx:39](https://github.com/dannyboy2323/awtb/blob/a16e2d17dba2fbd3b954007169b8a2c8ec324b9c/components/public/StoryReader.tsx#L39)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [components/public/StoryReader.tsx:39](https://github.com/dannyboy23
 
 > **url**: `string`
 
-Defined in: [components/public/StoryReader.tsx:36](https://github.com/dannyboy2323/awtb/blob/db4dff3bd24aaa50f53f6f86c8aab69b32d0b5e1/components/public/StoryReader.tsx#L36)
+Defined in: [components/public/StoryReader.tsx:36](https://github.com/dannyboy2323/awtb/blob/a16e2d17dba2fbd3b954007169b8a2c8ec324b9c/components/public/StoryReader.tsx#L36)
 
 ***
 
@@ -38,4 +38,4 @@ Defined in: [components/public/StoryReader.tsx:36](https://github.com/dannyboy23
 
 > **width**: `number`
 
-Defined in: [components/public/StoryReader.tsx:38](https://github.com/dannyboy2323/awtb/blob/db4dff3bd24aaa50f53f6f86c8aab69b32d0b5e1/components/public/StoryReader.tsx#L38)
+Defined in: [components/public/StoryReader.tsx:38](https://github.com/dannyboy2323/awtb/blob/a16e2d17dba2fbd3b954007169b8a2c8ec324b9c/components/public/StoryReader.tsx#L38)
