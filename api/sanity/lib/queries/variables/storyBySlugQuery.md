@@ -8,7 +8,7 @@
 
 > `const` **storyBySlugQuery**: "\n  \*\[\_type == \"story\" && slug.current == $slug\]\[0\] \{\n    \_id,\n    title,\n    slug,\n    publishedAt,\n    \"coverImage\": coverImage \{\n      alt,\n      \"asset\": asset-\> \{\n        \_id,\n        url,\n        metadata \{ dimensions \{ width, height \} \}\n      \}\n    \},\n    \"pages\": pages\[\] \{\n      \_key,\n      prose\[\] \{\n        ...,\n        \_type == \"panelImage\" =\> \{\n          ...,\n          \"image\": image \{\n            \"asset\": asset-\> \{\n              \_id,\n              url,\n              metadata \{ dimensions \{ width, height \} \}\n            \}\n          \}\n        \}\n      \}\n    \}\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:192](https://github.com/dannyboy2323/awtb/blob/32f773be44b5a66325a3c932b0db0ff72aa4185a/sanity/lib/queries.ts#L192)
+Defined in: [sanity/lib/queries.ts:192](https://github.com/dannyboy2323/awtb/blob/3cb3a8cb9b4e112a70767ae1aca6464349ddbb17/sanity/lib/queries.ts#L192)
 
 ADD THIS TO sanity/lib/queries.ts
 Replace the existing storyBySlugQuery and StoryBySlugQueryResult.
