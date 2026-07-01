@@ -8,7 +8,7 @@
 
 > `const` **redis**: `Redis`
 
-Defined in: [lib/redis.ts:9](https://github.com/dannyboy2323/awtb/blob/580a9be31308333e1da4d0a52f744cddf62d2b42/lib/redis.ts#L9)
+Defined in: [lib/redis.ts:9](https://github.com/dannyboy2323/awtb/blob/3c3732efbb72c4617d089f1b2b60b554a0d895c9/lib/redis.ts#L9)
 
 Upstash Redis client using Vercel KV integration variable names.
 The Vercel KV integration provides KV_REST_API_URL and KV_REST_API_TOKEN

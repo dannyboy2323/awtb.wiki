@@ -8,6 +8,6 @@
 
 > `const` **apiVersion**: `string`
 
-Defined in: [sanity/lib/api.ts:27](https://github.com/dannyboy2323/awtb/blob/580a9be31308333e1da4d0a52f744cddf62d2b42/sanity/lib/api.ts#L27)
+Defined in: [sanity/lib/api.ts:27](https://github.com/dannyboy2323/awtb/blob/3c3732efbb72c4617d089f1b2b60b554a0d895c9/sanity/lib/api.ts#L27)
 
 see https://www.sanity.io/docs/api-versioning for how versioning works
