@@ -8,7 +8,7 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [components/public/StoryPage.tsx:113](https://github.com/dannyboy2323/awtb/blob/a16e2d17dba2fbd3b954007169b8a2c8ec324b9c/components/public/StoryPage.tsx#L113)
+Defined in: [components/public/StoryPage.tsx:113](https://github.com/dannyboy2323/awtb/blob/288eec0cd8eb41be681883132367862cde3f521c/components/public/StoryPage.tsx#L113)
 
 ## Parameters
 

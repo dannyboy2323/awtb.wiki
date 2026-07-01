@@ -8,4 +8,4 @@
 
 > `const` **postQuery**: "\n  \*\[\_type == \"post\" && slug.current == $slug\] \[0\] \{\n    content\[\]\{\n    ...,\n    markDefs\[\]\{\n      ...,\n      \n  \_type == \"link\" =\> \{\n    \"page\": page-\>slug.current,\n    \"post\": post-\>slug.current\n  \}\n\n    \}\n  \},\n    \n  \_id,\n  \"status\": select(\_originalId in path(\"drafts.\*\*\") =\> \"draft\", \"published\"),\n  \"title\": coalesce(title, \"Untitled\"),\n  \"slug\": slug.current,\n  excerpt,\n  coverImage,\n  \"date\": coalesce(date, \_updatedAt),\n  \"author\": author-\>\{firstName, lastName, picture\},\n\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:80](https://github.com/dannyboy2323/awtb/blob/a16e2d17dba2fbd3b954007169b8a2c8ec324b9c/sanity/lib/queries.ts#L80)
+Defined in: [sanity/lib/queries.ts:80](https://github.com/dannyboy2323/awtb/blob/288eec0cd8eb41be681883132367862cde3f521c/sanity/lib/queries.ts#L80)
