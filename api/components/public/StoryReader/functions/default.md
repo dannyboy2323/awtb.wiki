@@ -8,7 +8,7 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [components/public/StoryReader.tsx:170](https://github.com/dannyboy2323/awtb/blob/288eec0cd8eb41be681883132367862cde3f521c/components/public/StoryReader.tsx#L170)
+Defined in: [components/public/StoryReader.tsx:169](https://github.com/dannyboy2323/awtb/blob/32f773be44b5a66325a3c932b0db0ff72aa4185a/components/public/StoryReader.tsx#L169)
 
 ## Parameters
 
