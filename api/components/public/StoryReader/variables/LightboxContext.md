@@ -8,4 +8,4 @@
 
 > `const` **LightboxContext**: `Context`\<`LightboxContextValue`\>
 
-Defined in: [components/public/StoryReader.tsx:45](https://github.com/dannyboy2323/awtb/blob/25e4d0df72e26a6f92c24763da485aa1881c015c/components/public/StoryReader.tsx#L45)
+Defined in: [components/public/StoryReader.tsx:45](https://github.com/dannyboy2323/awtb/blob/56cdb3c6fa98041ac97371ab6561676be0749fbe/components/public/StoryReader.tsx#L45)
