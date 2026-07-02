@@ -8,4 +8,4 @@
 
 > **sanityFetch**: `DefinedFetchType`
 
-Defined in: [sanity/lib/live.ts:10](https://github.com/dannyboy2323/awtb/blob/d5fadf564d5191d1287f495b1ac70e1b83b47042/sanity/lib/live.ts#L10)
+Defined in: [sanity/lib/live.ts:10](https://github.com/dannyboy2323/awtb/blob/0ae0389ea937d6f2094cb6231b2e79e172ea98d8/sanity/lib/live.ts#L10)

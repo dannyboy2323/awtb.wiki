@@ -8,7 +8,7 @@
 
 > `const` **serverPostHog**: `PostHog`
 
-Defined in: [lib/posthog.ts:27](https://github.com/dannyboy2323/awtb/blob/d5fadf564d5191d1287f495b1ac70e1b83b47042/lib/posthog.ts#L27)
+Defined in: [lib/posthog.ts:27](https://github.com/dannyboy2323/awtb/blob/0ae0389ea937d6f2094cb6231b2e79e172ea98d8/lib/posthog.ts#L27)
 
 Server-side PostHog client.
 Use this in Server Components, API routes, and Server Actions.

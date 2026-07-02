@@ -8,7 +8,7 @@
 
 > **useLightbox**(): `LightboxContextValue`
 
-Defined in: [components/public/StoryReader.tsx:49](https://github.com/dannyboy2323/awtb/blob/d5fadf564d5191d1287f495b1ac70e1b83b47042/components/public/StoryReader.tsx#L49)
+Defined in: [components/public/StoryReader.tsx:49](https://github.com/dannyboy2323/awtb/blob/0ae0389ea937d6f2094cb6231b2e79e172ea98d8/components/public/StoryReader.tsx#L49)
 
 ## Returns
 
