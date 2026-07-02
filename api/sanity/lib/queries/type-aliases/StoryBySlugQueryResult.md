@@ -8,4 +8,4 @@
 
 > **StoryBySlugQueryResult** = \{ `_id`: `string`; `coverImage`: \{ `alt`: `string` \| `null`; `asset`: \{ `_id`: `string`; `metadata`: \{ `dimensions`: \{ `height`: `number`; `width`: `number`; \}; \} \| `null`; `url`: `string`; \} \| `null`; \} \| `null`; `pages`: `object`[] \| `null`; `publishedAt`: `string` \| `null`; `slug`: \{ `current`: `string`; \} \| `null`; `title`: `string` \| `null`; \} \| `null`
 
-Defined in: [sanity/lib/queries.ts:233](https://github.com/dannyboy2323/awtb/blob/376475d0b91599c54b06a02e5b89162b6a71686f/sanity/lib/queries.ts#L233)
+Defined in: [sanity/lib/queries.ts:233](https://github.com/dannyboy2323/awtb/blob/1f75b399e12996aee489ccc06d483302804bfcef/sanity/lib/queries.ts#L233)
