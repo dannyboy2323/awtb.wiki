@@ -8,7 +8,7 @@
 
 > `const` **storyBySlugQuery**: "\n  \*\[\_type == \"story\" && slug.current == $slug\]\[0\] \{\n    \_id,\n    title,\n    slug,\n    publishedAt,\n    \"coverImage\": coverImage \{\n      alt,\n      \"asset\": asset-\> \{\n        \_id,\n        url,\n        metadata \{ dimensions \{ width, height \} \}\n      \}\n    \},\n    \"coverImagePortrait\": coverImagePortrait \{\n      alt,\n      \"asset\": asset-\> \{\n        \_id,\n        url,\n        metadata \{ dimensions \{ width, height \} \}\n      \}\n    \},\n    \"pages\": pages\[\] \{\n      \_key,\n      prose\[\] \{\n        ...,\n        \_type == \"panelImage\" =\> \{\n          ...,\n          \"image\": image \{\n            \"asset\": asset-\> \{\n              \_id,\n              url,\n              metadata \{ dimensions \{ width, height \} \}\n            \}\n          \}\n        \}\n      \}\n    \}\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:192](https://github.com/dannyboy2323/awtb/blob/b0773983c2ea97bbb365be214821b52a0032f8d4/sanity/lib/queries.ts#L192)
+Defined in: [sanity/lib/queries.ts:192](https://github.com/dannyboy2323/awtb/blob/25e4d0df72e26a6f92c24763da485aa1881c015c/sanity/lib/queries.ts#L192)
 
 ADD THIS TO sanity/lib/queries.ts
 Replace the existing storyBySlugQuery and StoryBySlugQueryResult.

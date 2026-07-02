@@ -8,7 +8,7 @@
 
 > `const` **webhookRatelimit**: `RegionRatelimit`
 
-Defined in: [lib/redis.ts:18](https://github.com/dannyboy2323/awtb/blob/b0773983c2ea97bbb365be214821b52a0032f8d4/lib/redis.ts#L18)
+Defined in: [lib/redis.ts:18](https://github.com/dannyboy2323/awtb/blob/25e4d0df72e26a6f92c24763da485aa1881c015c/lib/redis.ts#L18)
 
 Rate limiter for the /api/revalidate webhook endpoint.
 Allows 10 requests per 60 seconds per source IP.
