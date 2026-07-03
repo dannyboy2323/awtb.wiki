@@ -6,7 +6,9 @@
 
 # Interface: CoverImageAsset
 
-Defined in: [components/public/StoryReader.tsx:42](https://github.com/dannyboy2323/awtb/blob/99280690788e617ae043b0a9d36ff61df5d3c3bb/components/public/StoryReader.tsx#L42)
+Defined in: [components/public/StoryReader.tsx:64](https://github.com/dannyboy2323/awtb/blob/f8f849b55acf05b103ea75e59cf3f0108d36eafe/components/public/StoryReader.tsx#L64)
+
+Cover image asset from a Sanity image field.
 
 ## Properties
 
@@ -14,7 +16,7 @@ Defined in: [components/public/StoryReader.tsx:42](https://github.com/dannyboy23
 
 > `optional` **alt?**: `string` \| `null`
 
-Defined in: [components/public/StoryReader.tsx:48](https://github.com/dannyboy2323/awtb/blob/99280690788e617ae043b0a9d36ff61df5d3c3bb/components/public/StoryReader.tsx#L48)
+Defined in: [components/public/StoryReader.tsx:70](https://github.com/dannyboy2323/awtb/blob/f8f849b55acf05b103ea75e59cf3f0108d36eafe/components/public/StoryReader.tsx#L70)
 
 ***
 
@@ -22,4 +24,4 @@ Defined in: [components/public/StoryReader.tsx:48](https://github.com/dannyboy23
 
 > **asset**: \{ `_id`: `string`; `metadata?`: \{ `dimensions?`: \{ `height`: `number`; `width`: `number`; \}; \} \| `null`; `url`: `string`; \} \| `null`
 
-Defined in: [components/public/StoryReader.tsx:43](https://github.com/dannyboy2323/awtb/blob/99280690788e617ae043b0a9d36ff61df5d3c3bb/components/public/StoryReader.tsx#L43)
+Defined in: [components/public/StoryReader.tsx:65](https://github.com/dannyboy2323/awtb/blob/f8f849b55acf05b103ea75e59cf3f0108d36eafe/components/public/StoryReader.tsx#L65)
