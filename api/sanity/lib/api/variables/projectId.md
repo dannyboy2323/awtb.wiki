@@ -8,4 +8,4 @@
 
 > `const` **projectId**: `string`
 
-Defined in: [sanity/lib/api.ts:19](https://github.com/dannyboy2323/awtb/blob/09905f96f2f1b8548ea0e3aad69509f9cf6e7d88/sanity/lib/api.ts#L19)
+Defined in: [sanity/lib/api.ts:19](https://github.com/dannyboy2323/awtb/blob/99280690788e617ae043b0a9d36ff61df5d3c3bb/sanity/lib/api.ts#L19)
