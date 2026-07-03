@@ -8,4 +8,4 @@
 
 > `const` **settingsQuery**: "\*\[\_type == \"settings\"\]\[0\]"
 
-Defined in: [sanity/lib/queries.ts:3](https://github.com/dannyboy2323/awtb/blob/f8f849b55acf05b103ea75e59cf3f0108d36eafe/sanity/lib/queries.ts#L3)
+Defined in: [sanity/lib/queries.ts:3](https://github.com/dannyboy2323/awtb/blob/afcebaf7e8ff9c420134aacd0bbcf49f974160be/sanity/lib/queries.ts#L3)
