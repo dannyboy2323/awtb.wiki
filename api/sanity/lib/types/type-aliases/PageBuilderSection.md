@@ -8,4 +8,4 @@
 
 > **PageBuilderSection** = `NonNullable`\<`NonNullable`\<`GetPageQueryResult`\>\[`"pageBuilder"`\]\>\[`number`\]
 
-Defined in: [sanity/lib/types.ts:3](https://github.com/dannyboy2323/awtb/blob/b97044079872a04744fc73ddb0924dfd9008f15b/sanity/lib/types.ts#L3)
+Defined in: [sanity/lib/types.ts:3](https://github.com/dannyboy2323/awtb/blob/4164a76cc3d3148bfcc298e0f0f8541b4d0a7dd4/sanity/lib/types.ts#L3)
