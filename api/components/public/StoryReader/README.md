@@ -8,7 +8,13 @@
 
 ## Interfaces
 
+- [CoverImageAsset](interfaces/CoverImageAsset.md)
 - [LightboxImage](interfaces/LightboxImage.md)
+- [StoryReaderProps](interfaces/StoryReaderProps.md)
+
+## Type Aliases
+
+- [BodyBlock](type-aliases/BodyBlock.md)
 
 ## Variables
 

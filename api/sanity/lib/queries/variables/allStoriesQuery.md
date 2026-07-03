@@ -8,6 +8,6 @@
 
 > `const` **allStoriesQuery**: "\n  \*\[\_type == \"story\" && defined(publishedAt)\] \| order(orderRank asc) \{\n    \_id,\n    title,\n    \"slug\": slug.current,\n    publishedAt,\n    postcard\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:108](https://github.com/dannyboy2323/awtb/blob/0ae0389ea937d6f2094cb6231b2e79e172ea98d8/sanity/lib/queries.ts#L108)
+Defined in: [sanity/lib/queries.ts:108](https://github.com/dannyboy2323/awtb/blob/b97044079872a04744fc73ddb0924dfd9008f15b/sanity/lib/queries.ts#L108)
 
 All published stories ordered by orderRank, for the postcard grid
