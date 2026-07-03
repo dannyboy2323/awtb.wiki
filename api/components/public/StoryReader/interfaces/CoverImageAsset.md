@@ -6,7 +6,7 @@
 
 # Interface: CoverImageAsset
 
-Defined in: [components/public/StoryReader.tsx:59](https://github.com/dannyboy2323/awtb/blob/bb3e9af5851e2085c86bf53b323761793647d455/components/public/StoryReader.tsx#L59)
+Defined in: [components/public/StoryReader.tsx:42](https://github.com/dannyboy2323/awtb/blob/09905f96f2f1b8548ea0e3aad69509f9cf6e7d88/components/public/StoryReader.tsx#L42)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [components/public/StoryReader.tsx:59](https://github.com/dannyboy23
 
 > `optional` **alt?**: `string` \| `null`
 
-Defined in: [components/public/StoryReader.tsx:65](https://github.com/dannyboy2323/awtb/blob/bb3e9af5851e2085c86bf53b323761793647d455/components/public/StoryReader.tsx#L65)
+Defined in: [components/public/StoryReader.tsx:48](https://github.com/dannyboy2323/awtb/blob/09905f96f2f1b8548ea0e3aad69509f9cf6e7d88/components/public/StoryReader.tsx#L48)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [components/public/StoryReader.tsx:65](https://github.com/dannyboy23
 
 > **asset**: \{ `_id`: `string`; `metadata?`: \{ `dimensions?`: \{ `height`: `number`; `width`: `number`; \}; \} \| `null`; `url`: `string`; \} \| `null`
 
-Defined in: [components/public/StoryReader.tsx:60](https://github.com/dannyboy2323/awtb/blob/bb3e9af5851e2085c86bf53b323761793647d455/components/public/StoryReader.tsx#L60)
+Defined in: [components/public/StoryReader.tsx:43](https://github.com/dannyboy2323/awtb/blob/09905f96f2f1b8548ea0e3aad69509f9cf6e7d88/components/public/StoryReader.tsx#L43)

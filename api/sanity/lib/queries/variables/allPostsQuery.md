@@ -8,4 +8,4 @@
 
 > `const` **allPostsQuery**: "\n  \*\[\_type == \"post\" && defined(slug.current)\] \| order(date desc, \_updatedAt desc) \{\n    \n  \_id,\n  \"status\": select(\_originalId in path(\"drafts.\*\*\") =\> \"draft\", \"published\"),\n  \"title\": coalesce(title, \"Untitled\"),\n  \"slug\": slug.current,\n  excerpt,\n  coverImage,\n  \"date\": coalesce(date, \_updatedAt),\n  \"author\": author-\>\{firstName, lastName, picture\},\n\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:68](https://github.com/dannyboy2323/awtb/blob/bb3e9af5851e2085c86bf53b323761793647d455/sanity/lib/queries.ts#L68)
+Defined in: [sanity/lib/queries.ts:68](https://github.com/dannyboy2323/awtb/blob/09905f96f2f1b8548ea0e3aad69509f9cf6e7d88/sanity/lib/queries.ts#L68)
