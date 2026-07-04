@@ -23,4 +23,5 @@
 ## Functions
 
 - [default](functions/default.md)
+- [normalizeBlocks](functions/normalizeBlocks.md)
 - [useLightbox](functions/useLightbox.md)
