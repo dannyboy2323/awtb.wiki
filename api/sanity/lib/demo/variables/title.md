@@ -8,6 +8,6 @@
 
 > `const` **title**: `"Sanity + Next.js"` = `'Sanity + Next.js'`
 
-Defined in: [sanity/lib/demo.ts:5](https://github.com/dannyboy2323/awtb/blob/2dddcc8c436f91563b939c7720e85e777434f614/sanity/lib/demo.ts#L5)
+Defined in: [sanity/lib/demo.ts:5](https://github.com/dannyboy2323/awtb/blob/b0896c1fa8fcdcc3a0e0b3a34729c45cbd66b6ec/sanity/lib/demo.ts#L5)
 
 Demo data used as placeholders and initial values for the blog
