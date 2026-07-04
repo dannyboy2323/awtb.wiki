@@ -8,7 +8,7 @@
 
 > **sendEmail**(`options`): `Promise`\<`CreateEmailResponseSuccess`\>
 
-Defined in: [lib/email.ts:42](https://github.com/dannyboy2323/awtb/blob/ba02aa4d556a0eef2f05b2373d8cc85485989d2b/lib/email.ts#L42)
+Defined in: [lib/email.ts:42](https://github.com/dannyboy2323/awtb/blob/77662f531bcf379ce1b9d9a1cd2ca90df7e96f52/lib/email.ts#L42)
 
 Sends a transactional email via Resend.
 Throws on failure — wrap in try/catch in API routes.
