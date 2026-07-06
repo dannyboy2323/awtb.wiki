@@ -8,7 +8,7 @@
 
 > **getFeaturedStorySlug**(): `Promise`\<`string` \| `null`\>
 
-Defined in: [lib/edge-config.ts:7](https://github.com/dannyboy2323/awtb/blob/b0896c1fa8fcdcc3a0e0b3a34729c45cbd66b6ec/lib/edge-config.ts#L7)
+Defined in: [lib/edge-config.ts:7](https://github.com/dannyboy2323/awtb/blob/7e8cbe86db4f18feda9f2847e40af04b0a98e66e/lib/edge-config.ts#L7)
 
 Reads the featured story slug from Vercel Edge Config.
 Returns in < 1ms from the edge — used on the landing page hero.

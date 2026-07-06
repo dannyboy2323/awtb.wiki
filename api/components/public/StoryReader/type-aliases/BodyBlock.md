@@ -8,6 +8,6 @@
 
 > **BodyBlock** = `Record`\<`string`, `any`\>
 
-Defined in: [components/public/StoryReader.tsx:92](https://github.com/dannyboy2323/awtb/blob/b0896c1fa8fcdcc3a0e0b3a34729c45cbd66b6ec/components/public/StoryReader.tsx#L92)
+Defined in: [components/public/StoryReader.tsx:79](https://github.com/dannyboy2323/awtb/blob/7e8cbe86db4f18feda9f2847e40af04b0a98e66e/components/public/StoryReader.tsx#L79)
 
 A single Portable Text block from the Sanity body field.

@@ -6,7 +6,7 @@
 
 # Interface: StoryReaderProps
 
-Defined in: [components/public/StoryReader.tsx:115](https://github.com/dannyboy2323/awtb/blob/b0896c1fa8fcdcc3a0e0b3a34729c45cbd66b6ec/components/public/StoryReader.tsx#L115)
+Defined in: [components/public/StoryReader.tsx:102](https://github.com/dannyboy2323/awtb/blob/7e8cbe86db4f18feda9f2847e40af04b0a98e66e/components/public/StoryReader.tsx#L102)
 
 Props accepted by the StoryReader component.
 
@@ -16,7 +16,7 @@ Props accepted by the StoryReader component.
 
 > **body**: [`BodyBlock`](../type-aliases/BodyBlock.md)[] \| `null`
 
-Defined in: [components/public/StoryReader.tsx:120](https://github.com/dannyboy2323/awtb/blob/b0896c1fa8fcdcc3a0e0b3a34729c45cbd66b6ec/components/public/StoryReader.tsx#L120)
+Defined in: [components/public/StoryReader.tsx:107](https://github.com/dannyboy2323/awtb/blob/7e8cbe86db4f18feda9f2847e40af04b0a98e66e/components/public/StoryReader.tsx#L107)
 
 Full story body as a flat Portable Text block array from Sanity.
 
@@ -26,7 +26,7 @@ Full story body as a flat Portable Text block array from Sanity.
 
 > **coverImage**: [`CoverImageAsset`](CoverImageAsset.md) \| `null`
 
-Defined in: [components/public/StoryReader.tsx:117](https://github.com/dannyboy2323/awtb/blob/b0896c1fa8fcdcc3a0e0b3a34729c45cbd66b6ec/components/public/StoryReader.tsx#L117)
+Defined in: [components/public/StoryReader.tsx:104](https://github.com/dannyboy2323/awtb/blob/7e8cbe86db4f18feda9f2847e40af04b0a98e66e/components/public/StoryReader.tsx#L104)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [components/public/StoryReader.tsx:117](https://github.com/dannyboy2
 
 > **coverImagePortrait**: [`CoverImageAsset`](CoverImageAsset.md) \| `null`
 
-Defined in: [components/public/StoryReader.tsx:118](https://github.com/dannyboy2323/awtb/blob/b0896c1fa8fcdcc3a0e0b3a34729c45cbd66b6ec/components/public/StoryReader.tsx#L118)
+Defined in: [components/public/StoryReader.tsx:105](https://github.com/dannyboy2323/awtb/blob/7e8cbe86db4f18feda9f2847e40af04b0a98e66e/components/public/StoryReader.tsx#L105)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [components/public/StoryReader.tsx:118](https://github.com/dannyboy2
 
 > **title**: `string`
 
-Defined in: [components/public/StoryReader.tsx:116](https://github.com/dannyboy2323/awtb/blob/b0896c1fa8fcdcc3a0e0b3a34729c45cbd66b6ec/components/public/StoryReader.tsx#L116)
+Defined in: [components/public/StoryReader.tsx:103](https://github.com/dannyboy2323/awtb/blob/7e8cbe86db4f18feda9f2847e40af04b0a98e66e/components/public/StoryReader.tsx#L103)
