@@ -8,12 +8,11 @@
 
 > `const` **storyBySlugQuery**: "\n  \*\[\_type == \"story\" && slug.current == $slug\]\[0\] \{\n    \_id,\n    title,\n    slug,\n    publishedAt,\n    \"coverImage\": coverImage \{\n      alt,\n      \"asset\": asset-\> \{\n        \_id,\n        url,\n        metadata \{ dimensions \{ width, height \} \}\n      \}\n    \},\n    \"coverImagePortrait\": coverImagePortrait \{\n      alt,\n      \"asset\": asset-\> \{\n        \_id,\n        url,\n        metadata \{ dimensions \{ width, height \} \}\n      \}\n    \},\n    \"body\": body\[\] \{\n      ...,\n      \_type == \"panelImage\" =\> \{\n        ...,\n        \"image\": image \{\n          \"asset\": asset-\> \{\n            \_id,\n            url,\n            metadata \{ dimensions \{ width, height \} \}\n          \}\n        \}\n      \}\n    \}\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:192](https://github.com/dannyboy2323/awtb/blob/93dde9c8445582b54fc352ce55dd18fe979c4795/sanity/lib/queries.ts#L192)
+Defined in: [sanity/lib/queries.ts:150](https://github.com/dannyboy2323/awtb/blob/86530b61c5df301c0df0675ff41d912e50f4a6e2/sanity/lib/queries.ts#L150)
 
-ADD THIS TO sanity/lib/queries.ts
-Replace the existing storyBySlugQuery and StoryBySlugQueryResult.
+Story reader query — fetches a full story with all pages and panels.
 
-Changes from previous version:
-  - Removed panels[] dereference (panels now live inline in prose)
-  - Added coverImage with asset URL + metadata
-  - Simplified pages fetch (just prose, which contains inline panelImage blocks)
+Fetches a complete story by slug, including its cover images and the full
+`body` Portable Text array. Panel images embedded in the body are fetched
+with asset URL + dimension metadata so urlForImage() can build optimized
+WebP URLs at render time.

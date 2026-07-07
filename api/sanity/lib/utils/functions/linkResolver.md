@@ -8,7 +8,13 @@
 
 > **linkResolver**(`link`): `string` \| `null`
 
-Defined in: [sanity/lib/utils.ts:30](https://github.com/dannyboy2323/awtb/blob/93dde9c8445582b54fc352ce55dd18fe979c4795/sanity/lib/utils.ts#L30)
+Defined in: [sanity/lib/utils.ts:36](https://github.com/dannyboy2323/awtb/blob/86530b61c5df301c0df0675ff41d912e50f4a6e2/sanity/lib/utils.ts#L36)
+
+Resolve a `link` object to a URL path.
+
+Handles the URL and page link types. (The Sanity starter also supported a
+`post` link type pointing at `/posts/:slug`; the post document type has been
+removed, so that case no longer exists.)
 
 ## Parameters
 

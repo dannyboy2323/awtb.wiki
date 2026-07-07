@@ -12,15 +12,11 @@
 
 ## Variables
 
-- [allPostsQuery](variables/allPostsQuery.md)
 - [allStoriesQuery](variables/allStoriesQuery.md)
 - [allStorySlugsQuery](variables/allStorySlugsQuery.md)
 - [featuredStoryQuery](variables/featuredStoryQuery.md)
 - [getPageQuery](variables/getPageQuery.md)
-- [morePostsQuery](variables/morePostsQuery.md)
 - [pagesSlugs](variables/pagesSlugs.md)
-- [postPagesSlugs](variables/postPagesSlugs.md)
-- [postQuery](variables/postQuery.md)
 - [settingsQuery](variables/settingsQuery.md)
 - [sitemapData](variables/sitemapData.md)
 - [siteSettingsQuery](variables/siteSettingsQuery.md)

@@ -8,6 +8,6 @@
 
 > `const` **siteSettingsQuery**: "\n  \*\[\_type == \"siteSettings\"\]\[0\] \{\n    featuredStory-\> \{\n      \_id, title, \"slug\": slug.current, postcard\n    \},\n    deskBackgroundImage\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:156](https://github.com/dannyboy2323/awtb/blob/93dde9c8445582b54fc352ce55dd18fe979c4795/sanity/lib/queries.ts#L156)
+Defined in: [sanity/lib/queries.ts:125](https://github.com/dannyboy2323/awtb/blob/86530b61c5df301c0df0675ff41d912e50f4a6e2/sanity/lib/queries.ts#L125)
 
 Site settings singleton
