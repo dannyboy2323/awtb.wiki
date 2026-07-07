@@ -8,6 +8,6 @@
 
 > `const` **title**: `"Adventures with the Bull"` = `'Adventures with the Bull'`
 
-Defined in: [sanity/lib/demo.ts:15](https://github.com/dannyboy2323/awtb/blob/86530b61c5df301c0df0675ff41d912e50f4a6e2/sanity/lib/demo.ts#L15)
+Defined in: [sanity/lib/demo.ts:15](https://github.com/dannyboy2323/awtb/blob/abba1f80f5708988b083f7e65debb67696490029/sanity/lib/demo.ts#L15)
 
 Fallback site title shown in the browser tab and header when Sanity has none.
