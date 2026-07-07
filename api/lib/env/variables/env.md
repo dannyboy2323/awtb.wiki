@@ -8,4 +8,4 @@
 
 > `const` **env**: `Readonly`\<\{ `BLOB_READ_WRITE_TOKEN`: `string`; `CLERK_SECRET_KEY`: `string`; `DATABASE_URL`: `string`; `DATABASE_URL_UNPOOLED`: `string`; `KV_REST_API_TOKEN`: `string`; `KV_REST_API_URL`: `string`; `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`: `string`; `NEXT_PUBLIC_POSTHOG_HOST`: `string`; `NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN`: `string`; `NEXT_PUBLIC_SANITY_API_VERSION`: `string`; `NEXT_PUBLIC_SANITY_DATASET`: `string`; `NEXT_PUBLIC_SANITY_PROJECT_ID`: `string`; `NEXT_PUBLIC_SENTRY_DSN`: `string`; `NEXT_PUBLIC_SITE_URL`: `string`; `NODE_ENV`: `"development"` \| `"test"` \| `"production"`; `RESEND_API_KEY`: `string`; `SANITY_API_READ_TOKEN`: `string`; `SANITY_WEBHOOK_SECRET`: `string`; `SENTRY_AUTH_TOKEN`: `string`; `SENTRY_ORG`: `string`; `SENTRY_PROJECT`: `string`; \}\>
 
-Defined in: [lib/env.ts:20](https://github.com/dannyboy2323/awtb/blob/11de38b00af0ac434956fc7ce12562a7f08cac92/lib/env.ts#L20)
+Defined in: [lib/env.ts:20](https://github.com/dannyboy2323/awtb/blob/997684a2c969fda21edba8b6af4411a602686a35/lib/env.ts#L20)
