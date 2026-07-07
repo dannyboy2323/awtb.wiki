@@ -8,7 +8,7 @@
 
 > **POST**(`req`): `Promise`\<`NextResponse`\<\{ `error`: `string`; \}\> \| `NextResponse`\<\{ `revalidated`: `boolean`; `timestamp`: `string`; `type`: `string`; \}\>\>
 
-Defined in: [app/api/revalidate/route.ts:10](https://github.com/dannyboy2323/awtb/blob/63e5dd4b751e059214cf5fd5135fff863d9c02da/app/api/revalidate/route.ts#L10)
+Defined in: [app/api/revalidate/route.ts:10](https://github.com/dannyboy2323/awtb/blob/11de38b00af0ac434956fc7ce12562a7f08cac92/app/api/revalidate/route.ts#L10)
 
 Receives Sanity publish events and purges the ISR cache.
 Protected by HMAC signature validation and rate limiting.

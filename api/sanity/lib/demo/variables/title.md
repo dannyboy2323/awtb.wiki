@@ -6,8 +6,8 @@
 
 # Variable: title
 
-> `const` **title**: `"Sanity + Next.js"` = `'Sanity + Next.js'`
+> `const` **title**: `"Adventures with the Bull"` = `'Adventures with the Bull'`
 
-Defined in: [sanity/lib/demo.ts:5](https://github.com/dannyboy2323/awtb/blob/63e5dd4b751e059214cf5fd5135fff863d9c02da/sanity/lib/demo.ts#L5)
+Defined in: [sanity/lib/demo.ts:15](https://github.com/dannyboy2323/awtb/blob/11de38b00af0ac434956fc7ce12562a7f08cac92/sanity/lib/demo.ts#L15)
 
-Demo data used as placeholders and initial values for the blog
+Fallback site title shown in the browser tab and header when Sanity has none.

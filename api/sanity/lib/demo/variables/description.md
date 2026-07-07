@@ -8,13 +8,16 @@
 
 > `const` **description**: `object`[]
 
-Defined in: [sanity/lib/demo.ts:7](https://github.com/dannyboy2323/awtb/blob/63e5dd4b751e059214cf5fd5135fff863d9c02da/sanity/lib/demo.ts#L7)
+Defined in: [sanity/lib/demo.ts:21](https://github.com/dannyboy2323/awtb/blob/11de38b00af0ac434956fc7ce12562a7f08cac92/sanity/lib/demo.ts#L21)
+
+Fallback site description as a Portable Text block array (matches the shape
+of the Sanity `settings.description` field so `toPlainText` can consume it).
 
 ## Type Declaration
 
 ### \_key
 
-> **\_key**: `string` = `'9f1a629887fd'`
+> **\_key**: `string` = `'awtb-desc-0'`
 
 ### \_type
 
@@ -26,7 +29,7 @@ Defined in: [sanity/lib/demo.ts:7](https://github.com/dannyboy2323/awtb/blob/63e
 
 ### markDefs
 
-> **markDefs**: `object`[]
+> **markDefs**: `never`[] = `[]`
 
 ### style
 

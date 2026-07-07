@@ -6,6 +6,8 @@
 
 # Variable: ogImageTitle
 
-> `const` **ogImageTitle**: `"A Next.js Blog with a Native Authoring Experience"` = `'A Next.js Blog with a Native Authoring Experience'`
+> `const` **ogImageTitle**: `"Adventures with the Bull"` = `'Adventures with the Bull'`
 
-Defined in: [sanity/lib/demo.ts:59](https://github.com/dannyboy2323/awtb/blob/63e5dd4b751e059214cf5fd5135fff863d9c02da/sanity/lib/demo.ts#L59)
+Defined in: [sanity/lib/demo.ts:39](https://github.com/dannyboy2323/awtb/blob/11de38b00af0ac434956fc7ce12562a7f08cac92/sanity/lib/demo.ts#L39)
+
+Fallback title used when composing the Open Graph share image.
