@@ -6,7 +6,7 @@
 
 # Interface: SendEmailOptions
 
-Defined in: [lib/email.ts:29](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/lib/email.ts#L29)
+Defined in: [lib/email.ts:29](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/email.ts#L29)
 
 Supported fields for one transactional Resend message.
 
@@ -16,7 +16,7 @@ Supported fields for one transactional Resend message.
 
 > `optional` **from?**: `string`
 
-Defined in: [lib/email.ts:35](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/lib/email.ts#L35)
+Defined in: [lib/email.ts:35](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/email.ts#L35)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [lib/email.ts:35](https://github.com/dannyboy2323/awtb/blob/ac274621
 
 > `optional` **html?**: `string`
 
-Defined in: [lib/email.ts:33](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/lib/email.ts#L33)
+Defined in: [lib/email.ts:33](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/email.ts#L33)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [lib/email.ts:33](https://github.com/dannyboy2323/awtb/blob/ac274621
 
 > `optional` **react?**: `ReactNode`
 
-Defined in: [lib/email.ts:32](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/lib/email.ts#L32)
+Defined in: [lib/email.ts:32](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/email.ts#L32)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [lib/email.ts:32](https://github.com/dannyboy2323/awtb/blob/ac274621
 
 > `optional` **replyTo?**: `string`
 
-Defined in: [lib/email.ts:36](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/lib/email.ts#L36)
+Defined in: [lib/email.ts:36](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/email.ts#L36)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [lib/email.ts:36](https://github.com/dannyboy2323/awtb/blob/ac274621
 
 > **subject**: `string`
 
-Defined in: [lib/email.ts:31](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/lib/email.ts#L31)
+Defined in: [lib/email.ts:31](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/email.ts#L31)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [lib/email.ts:31](https://github.com/dannyboy2323/awtb/blob/ac274621
 
 > `optional` **text?**: `string`
 
-Defined in: [lib/email.ts:34](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/lib/email.ts#L34)
+Defined in: [lib/email.ts:34](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/email.ts#L34)
 
 ***
 
@@ -64,4 +64,4 @@ Defined in: [lib/email.ts:34](https://github.com/dannyboy2323/awtb/blob/ac274621
 
 > **to**: `string` \| `string`[]
 
-Defined in: [lib/email.ts:30](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/lib/email.ts#L30)
+Defined in: [lib/email.ts:30](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/email.ts#L30)

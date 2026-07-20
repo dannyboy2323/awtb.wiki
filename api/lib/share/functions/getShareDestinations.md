@@ -8,7 +8,7 @@
 
 > **getShareDestinations**(`url`, `title`): [`ShareDestination`](../type-aliases/ShareDestination.md)[]
 
-Defined in: [lib/share.ts:36](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/lib/share.ts#L36)
+Defined in: [lib/share.ts:36](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/share.ts#L36)
 
 Builds the complete desktop sharing menu for the current page.
 

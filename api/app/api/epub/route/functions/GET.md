@@ -8,7 +8,7 @@
 
 > **GET**(`request`): `Promise`\<`Response`\>
 
-Defined in: [app/api/epub/route.ts:50](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/app/api/epub/route.ts#L50)
+Defined in: [app/api/epub/route.ts:50](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/app/api/epub/route.ts#L50)
 
 Generates an offline EPUB for the requested story or the current featured story.
 

@@ -8,12 +8,12 @@
 
 > **default**(`__namedParameters`): `Element` \| `null`
 
-Defined in: [components/public/FloatingNav.tsx:50](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/components/public/FloatingNav.tsx#L50)
+Defined in: [components/public/FloatingNav.tsx:49](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/components/public/FloatingNav.tsx#L49)
 
 Renders the global shadcn toolbar without affecting document flow.
 
-The toolbar hides while scrolling down or shortly after pointer exit, then
-reappears on upward scroll, top-edge hover, keyboard focus, or reveal click.
+The toolbar starts hidden, appears after a reveal click or meaningful scroll,
+and hides shortly after scrolling stops or the pointer exits.
 
 ## Parameters
 
