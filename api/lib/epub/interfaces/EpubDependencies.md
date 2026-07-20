@@ -6,7 +6,7 @@
 
 # Interface: EpubDependencies
 
-Defined in: [lib/epub.ts:35](https://github.com/dannyboy2323/awtb/blob/bc19a9dfa89aa44bd35c69e6265f99a53ffc5e73/lib/epub.ts#L35)
+Defined in: [lib/epub.ts:35](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/lib/epub.ts#L35)
 
 Injectable network boundary used to make EPUB image downloads testable.
 
@@ -16,7 +16,7 @@ Injectable network boundary used to make EPUB image downloads testable.
 
 > `optional` **fetchImage?**: (`url`) => `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [lib/epub.ts:36](https://github.com/dannyboy2323/awtb/blob/bc19a9dfa89aa44bd35c69e6265f99a53ffc5e73/lib/epub.ts#L36)
+Defined in: [lib/epub.ts:36](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/lib/epub.ts#L36)
 
 #### Parameters
 

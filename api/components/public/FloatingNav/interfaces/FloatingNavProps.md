@@ -6,7 +6,7 @@
 
 # Interface: FloatingNavProps
 
-Defined in: [components/public/FloatingNav.tsx:24](https://github.com/dannyboy2323/awtb/blob/bc19a9dfa89aa44bd35c69e6265f99a53ffc5e73/components/public/FloatingNav.tsx#L24)
+Defined in: [components/public/FloatingNav.tsx:24](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/components/public/FloatingNav.tsx#L24)
 
 Configuration accepted by the global floating navigation bar.
 
@@ -16,6 +16,6 @@ Configuration accepted by the global floating navigation bar.
 
 > `optional` **autoHideDelay?**: `number`
 
-Defined in: [components/public/FloatingNav.tsx:26](https://github.com/dannyboy2323/awtb/blob/bc19a9dfa89aa44bd35c69e6265f99a53ffc5e73/components/public/FloatingNav.tsx#L26)
+Defined in: [components/public/FloatingNav.tsx:26](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/components/public/FloatingNav.tsx#L26)
 
 Delay before the bar hides after the pointer leaves it.

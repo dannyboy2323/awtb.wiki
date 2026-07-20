@@ -8,7 +8,7 @@
 
 > **default**(`__namedParameters`): `Element` \| `null`
 
-Defined in: [components/public/FloatingNav.tsx:50](https://github.com/dannyboy2323/awtb/blob/bc19a9dfa89aa44bd35c69e6265f99a53ffc5e73/components/public/FloatingNav.tsx#L50)
+Defined in: [components/public/FloatingNav.tsx:50](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/components/public/FloatingNav.tsx#L50)
 
 Renders the global shadcn toolbar without affecting document flow.
 

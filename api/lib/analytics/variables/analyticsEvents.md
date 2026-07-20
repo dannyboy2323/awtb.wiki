@@ -8,7 +8,7 @@
 
 > `const` **analyticsEvents**: `object`
 
-Defined in: [lib/analytics.ts:7](https://github.com/dannyboy2323/awtb/blob/bc19a9dfa89aa44bd35c69e6265f99a53ffc5e73/lib/analytics.ts#L7)
+Defined in: [lib/analytics.ts:7](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/lib/analytics.ts#L7)
 
 Stable semantic event names used by the browser analytics boundary.
 
@@ -52,6 +52,10 @@ name. Dynamic context belongs in PostHog's event properties.
 ### lightboxClosed
 
 > `readonly` **lightboxClosed**: `"story_lightbox_closed"` = `'story_lightbox_closed'`
+
+### navAboutOpened
+
+> `readonly` **navAboutOpened**: `"floating_nav_about_opened"` = `'floating_nav_about_opened'`
 
 ### navHidden
 

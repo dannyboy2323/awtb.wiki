@@ -6,7 +6,7 @@
 
 # Interface: DeskHeroProps
 
-Defined in: [components/public/DeskHero.tsx:19](https://github.com/dannyboy2323/awtb/blob/bc19a9dfa89aa44bd35c69e6265f99a53ffc5e73/components/public/DeskHero.tsx#L19)
+Defined in: [components/public/DeskHero.tsx:19](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/components/public/DeskHero.tsx#L19)
 
 Props required to render the featured postcard over the desk artwork.
 
@@ -16,7 +16,7 @@ Props required to render the featured postcard over the desk artwork.
 
 > **postcardAlt**: `string`
 
-Defined in: [components/public/DeskHero.tsx:23](https://github.com/dannyboy2323/awtb/blob/bc19a9dfa89aa44bd35c69e6265f99a53ffc5e73/components/public/DeskHero.tsx#L23)
+Defined in: [components/public/DeskHero.tsx:23](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/components/public/DeskHero.tsx#L23)
 
 Alt text for the postcard
 
@@ -26,7 +26,7 @@ Alt text for the postcard
 
 > **postcardUrl**: `string`
 
-Defined in: [components/public/DeskHero.tsx:21](https://github.com/dannyboy2323/awtb/blob/bc19a9dfa89aa44bd35c69e6265f99a53ffc5e73/components/public/DeskHero.tsx#L21)
+Defined in: [components/public/DeskHero.tsx:21](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/components/public/DeskHero.tsx#L21)
 
 The featured story's postcard image URL (from Sanity CDN)
 
@@ -36,7 +36,7 @@ The featured story's postcard image URL (from Sanity CDN)
 
 > **storySlug**: `string`
 
-Defined in: [components/public/DeskHero.tsx:25](https://github.com/dannyboy2323/awtb/blob/bc19a9dfa89aa44bd35c69e6265f99a53ffc5e73/components/public/DeskHero.tsx#L25)
+Defined in: [components/public/DeskHero.tsx:25](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/components/public/DeskHero.tsx#L25)
 
 The slug of the featured story — used for the link
 
@@ -46,6 +46,6 @@ The slug of the featured story — used for the link
 
 > **storyTitle**: `string`
 
-Defined in: [components/public/DeskHero.tsx:27](https://github.com/dannyboy2323/awtb/blob/bc19a9dfa89aa44bd35c69e6265f99a53ffc5e73/components/public/DeskHero.tsx#L27)
+Defined in: [components/public/DeskHero.tsx:27](https://github.com/dannyboy2323/awtb/blob/ac274621887fccd0888e221e08830c6435adaa38/components/public/DeskHero.tsx#L27)
 
 The story title — used for accessibility
