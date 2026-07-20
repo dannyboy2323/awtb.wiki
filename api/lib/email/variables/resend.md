@@ -8,4 +8,4 @@
 
 > `const` **resend**: `Resend`
 
-Defined in: [lib/email.ts:23](https://github.com/dannyboy2323/awtb/blob/7ee73c55d5f8d2d519d25f582aeee7c6db5fd41e/lib/email.ts#L23)
+Defined in: [lib/email.ts:23](https://github.com/dannyboy2323/awtb/blob/e2e61bc66b15892ae0d8733f6f9b142b19c3ec13/lib/email.ts#L23)

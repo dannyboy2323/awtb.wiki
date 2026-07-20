@@ -8,7 +8,7 @@
 
 > `const` **analyticsEvents**: `object`
 
-Defined in: [lib/analytics.ts:7](https://github.com/dannyboy2323/awtb/blob/7ee73c55d5f8d2d519d25f582aeee7c6db5fd41e/lib/analytics.ts#L7)
+Defined in: [lib/analytics.ts:7](https://github.com/dannyboy2323/awtb/blob/e2e61bc66b15892ae0d8733f6f9b142b19c3ec13/lib/analytics.ts#L7)
 
 Stable semantic event names used by the browser analytics boundary.
 
@@ -24,6 +24,18 @@ name. Dynamic context belongs in PostHog's event properties.
 ### draftModeDisabled
 
 > `readonly` **draftModeDisabled**: `"draft_mode_disabled"` = `'draft_mode_disabled'`
+
+### epubDownloaded
+
+> `readonly` **epubDownloaded**: `"story_epub_downloaded"` = `'story_epub_downloaded'`
+
+### favoriteInstructionsOpened
+
+> `readonly` **favoriteInstructionsOpened**: `"browser_favorite_instructions_opened"` = `'browser_favorite_instructions_opened'`
+
+### favoriteLinkCopied
+
+> `readonly` **favoriteLinkCopied**: `"browser_favorite_link_copied"` = `'browser_favorite_link_copied'`
 
 ### footerAboutOpened
 
@@ -41,6 +53,18 @@ name. Dynamic context belongs in PostHog's event properties.
 
 > `readonly` **lightboxClosed**: `"story_lightbox_closed"` = `'story_lightbox_closed'`
 
+### navHidden
+
+> `readonly` **navHidden**: `"floating_nav_hidden"` = `'floating_nav_hidden'`
+
+### navHomeOpened
+
+> `readonly` **navHomeOpened**: `"floating_nav_home_opened"` = `'floating_nav_home_opened'`
+
+### navRevealed
+
+> `readonly` **navRevealed**: `"floating_nav_revealed"` = `'floating_nav_revealed'`
+
 ### panelOpened
 
 > `readonly` **panelOpened**: `"story_panel_opened"` = `'story_panel_opened'`
@@ -52,6 +76,14 @@ name. Dynamic context belongs in PostHog's event properties.
 ### sanityCorsManagementOpened
 
 > `readonly` **sanityCorsManagementOpened**: `"sanity_cors_management_opened"` = `'sanity_cors_management_opened'`
+
+### shareDestinationOpened
+
+> `readonly` **shareDestinationOpened**: `"share_destination_opened"` = `'share_destination_opened'`
+
+### shareOpened
+
+> `readonly` **shareOpened**: `"share_opened"` = `'share_opened'`
 
 ### storyOpened
 

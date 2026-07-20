@@ -6,7 +6,7 @@
 
 # Interface: PostcardGridProps
 
-Defined in: [components/public/PostcardGrid.tsx:18](https://github.com/dannyboy2323/awtb/blob/7ee73c55d5f8d2d519d25f582aeee7c6db5fd41e/components/public/PostcardGrid.tsx#L18)
+Defined in: [components/public/PostcardGrid.tsx:18](https://github.com/dannyboy2323/awtb/blob/e2e61bc66b15892ae0d8733f6f9b142b19c3ec13/components/public/PostcardGrid.tsx#L18)
 
 Props for the below-the-fold published-story grid.
 
@@ -16,4 +16,4 @@ Props for the below-the-fold published-story grid.
 
 > **stories**: [`Story`](Story.md)[]
 
-Defined in: [components/public/PostcardGrid.tsx:19](https://github.com/dannyboy2323/awtb/blob/7ee73c55d5f8d2d519d25f582aeee7c6db5fd41e/components/public/PostcardGrid.tsx#L19)
+Defined in: [components/public/PostcardGrid.tsx:19](https://github.com/dannyboy2323/awtb/blob/e2e61bc66b15892ae0d8733f6f9b142b19c3ec13/components/public/PostcardGrid.tsx#L19)
