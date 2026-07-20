@@ -8,6 +8,6 @@
 
 > `const` **client**: `SanityClient`
 
-Defined in: [sanity/lib/client.ts:7](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/sanity/lib/client.ts#L7)
+Defined in: [sanity/lib/client.ts:7](https://github.com/dannyboy2323/awtb/blob/477b41dafa7c042fb86c5f265bfb3a3ca0dd5ae3/sanity/lib/client.ts#L7)
 
 Published-perspective Sanity client with Visual Editing metadata enabled.

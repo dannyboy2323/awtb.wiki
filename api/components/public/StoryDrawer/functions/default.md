@@ -8,7 +8,7 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [components/public/StoryDrawer.tsx:38](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/components/public/StoryDrawer.tsx#L38)
+Defined in: [components/public/StoryDrawer.tsx:38](https://github.com/dannyboy2323/awtb/blob/477b41dafa7c042fb86c5f265bfb3a3ca0dd5ae3/components/public/StoryDrawer.tsx#L38)
 
 Renders a hidden-by-default shadcn Sheet for moving between ordered stories.
 
