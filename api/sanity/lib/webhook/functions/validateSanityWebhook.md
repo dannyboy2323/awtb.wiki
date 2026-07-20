@@ -8,7 +8,7 @@
 
 > **validateSanityWebhook**(`req`): `Promise`\<\{ `_type`: `string`; \} \| `null`\>
 
-Defined in: [sanity/lib/webhook.ts:8](https://github.com/dannyboy2323/awtb/blob/abba1f80f5708988b083f7e65debb67696490029/sanity/lib/webhook.ts#L8)
+Defined in: [sanity/lib/webhook.ts:8](https://github.com/dannyboy2323/awtb/blob/d76f17427bcbf57e76f33049a61d35a9c3e1c953/sanity/lib/webhook.ts#L8)
 
 Validates an incoming Sanity webhook request using HMAC signature.
 Throws if the signature is invalid — never trust unvalidated webhooks.

@@ -8,7 +8,7 @@
 
 > `const` **sitemapData**: "\n  \*\[\_type == \"page\" && defined(slug.current)\] \| order(\_type asc) \{\n    \"slug\": slug.current,\n    \_type,\n    \_updatedAt,\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:59](https://github.com/dannyboy2323/awtb/blob/abba1f80f5708988b083f7e65debb67696490029/sanity/lib/queries.ts#L59)
+Defined in: [sanity/lib/queries.ts:61](https://github.com/dannyboy2323/awtb/blob/d76f17427bcbf57e76f33049a61d35a9c3e1c953/sanity/lib/queries.ts#L61)
 
 Sitemap source — all published `page` documents. The starter query also
 unioned `post`; that document type has been removed.

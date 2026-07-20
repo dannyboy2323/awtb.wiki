@@ -8,4 +8,6 @@
 
 > `const` **settingsQuery**: "\*\[\_type == \"settings\"\]\[0\]"
 
-Defined in: [sanity/lib/queries.ts:3](https://github.com/dannyboy2323/awtb/blob/abba1f80f5708988b083f7e65debb67696490029/sanity/lib/queries.ts#L3)
+Defined in: [sanity/lib/queries.ts:4](https://github.com/dannyboy2323/awtb/blob/d76f17427bcbf57e76f33049a61d35a9c3e1c953/sanity/lib/queries.ts#L4)
+
+Global site settings used for metadata and shared navigation.

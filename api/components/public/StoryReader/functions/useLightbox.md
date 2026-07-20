@@ -8,7 +8,7 @@
 
 > **useLightbox**(): `LightboxContextValue`
 
-Defined in: [components/public/StoryReader.tsx:133](https://github.com/dannyboy2323/awtb/blob/abba1f80f5708988b083f7e65debb67696490029/components/public/StoryReader.tsx#L133)
+Defined in: [components/public/StoryReader.tsx:134](https://github.com/dannyboy2323/awtb/blob/d76f17427bcbf57e76f33049a61d35a9c3e1c953/components/public/StoryReader.tsx#L134)
 
 Hook for nested components to access the lightbox opener.
 

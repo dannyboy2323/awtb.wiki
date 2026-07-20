@@ -8,7 +8,7 @@
 
 > **DereferencedLink** = `object`
 
-Defined in: [sanity/lib/types.ts:15](https://github.com/dannyboy2323/awtb/blob/abba1f80f5708988b083f7e65debb67696490029/sanity/lib/types.ts#L15)
+Defined in: [sanity/lib/types.ts:17](https://github.com/dannyboy2323/awtb/blob/d76f17427bcbf57e76f33049a61d35a9c3e1c953/sanity/lib/types.ts#L17)
 
 Represents a Link after GROQ dereferencing (page becomes a slug string).
 
@@ -21,7 +21,7 @@ removed, so the post linkType and field are gone.
 
 > **\_type**: `"link"`
 
-Defined in: [sanity/lib/types.ts:16](https://github.com/dannyboy2323/awtb/blob/abba1f80f5708988b083f7e65debb67696490029/sanity/lib/types.ts#L16)
+Defined in: [sanity/lib/types.ts:18](https://github.com/dannyboy2323/awtb/blob/d76f17427bcbf57e76f33049a61d35a9c3e1c953/sanity/lib/types.ts#L18)
 
 ***
 
@@ -29,7 +29,7 @@ Defined in: [sanity/lib/types.ts:16](https://github.com/dannyboy2323/awtb/blob/a
 
 > `optional` **href?**: `string`
 
-Defined in: [sanity/lib/types.ts:18](https://github.com/dannyboy2323/awtb/blob/abba1f80f5708988b083f7e65debb67696490029/sanity/lib/types.ts#L18)
+Defined in: [sanity/lib/types.ts:20](https://github.com/dannyboy2323/awtb/blob/d76f17427bcbf57e76f33049a61d35a9c3e1c953/sanity/lib/types.ts#L20)
 
 ***
 
@@ -37,7 +37,7 @@ Defined in: [sanity/lib/types.ts:18](https://github.com/dannyboy2323/awtb/blob/a
 
 > `optional` **linkType?**: `"href"` \| `"page"`
 
-Defined in: [sanity/lib/types.ts:17](https://github.com/dannyboy2323/awtb/blob/abba1f80f5708988b083f7e65debb67696490029/sanity/lib/types.ts#L17)
+Defined in: [sanity/lib/types.ts:19](https://github.com/dannyboy2323/awtb/blob/d76f17427bcbf57e76f33049a61d35a9c3e1c953/sanity/lib/types.ts#L19)
 
 ***
 
@@ -45,7 +45,7 @@ Defined in: [sanity/lib/types.ts:17](https://github.com/dannyboy2323/awtb/blob/a
 
 > `optional` **openInNewTab?**: `boolean`
 
-Defined in: [sanity/lib/types.ts:20](https://github.com/dannyboy2323/awtb/blob/abba1f80f5708988b083f7e65debb67696490029/sanity/lib/types.ts#L20)
+Defined in: [sanity/lib/types.ts:22](https://github.com/dannyboy2323/awtb/blob/d76f17427bcbf57e76f33049a61d35a9c3e1c953/sanity/lib/types.ts#L22)
 
 ***
 
@@ -53,4 +53,4 @@ Defined in: [sanity/lib/types.ts:20](https://github.com/dannyboy2323/awtb/blob/a
 
 > `optional` **page?**: `string` \| `null`
 
-Defined in: [sanity/lib/types.ts:19](https://github.com/dannyboy2323/awtb/blob/abba1f80f5708988b083f7e65debb67696490029/sanity/lib/types.ts#L19)
+Defined in: [sanity/lib/types.ts:21](https://github.com/dannyboy2323/awtb/blob/d76f17427bcbf57e76f33049a61d35a9c3e1c953/sanity/lib/types.ts#L21)

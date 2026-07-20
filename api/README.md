@@ -13,6 +13,7 @@
 - [components/public/PostcardGrid](components/public/PostcardGrid/README.md)
 - [components/public/StoryPage](components/public/StoryPage/README.md)
 - [components/public/StoryReader](components/public/StoryReader/README.md)
+- [lib/analytics](lib/analytics/README.md)
 - [lib/edge-config](lib/edge-config/README.md)
 - [lib/email](lib/email/README.md)
 - [lib/env](lib/env/README.md)

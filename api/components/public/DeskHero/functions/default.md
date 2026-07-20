@@ -8,7 +8,7 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [components/public/DeskHero.tsx:166](https://github.com/dannyboy2323/awtb/blob/abba1f80f5708988b083f7e65debb67696490029/components/public/DeskHero.tsx#L166)
+Defined in: [components/public/DeskHero.tsx:167](https://github.com/dannyboy2323/awtb/blob/d76f17427bcbf57e76f33049a61d35a9c3e1c953/components/public/DeskHero.tsx#L167)
 
 ## Parameters
 
