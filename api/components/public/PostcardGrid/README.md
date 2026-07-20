@@ -6,6 +6,11 @@
 
 # components/public/PostcardGrid
 
+## Interfaces
+
+- [PostcardGridProps](interfaces/PostcardGridProps.md)
+- [Story](interfaces/Story.md)
+
 ## Functions
 
 - [default](functions/default.md)

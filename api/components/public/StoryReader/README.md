@@ -9,6 +9,7 @@
 ## Interfaces
 
 - [CoverImageAsset](interfaces/CoverImageAsset.md)
+- [LightboxContextValue](interfaces/LightboxContextValue.md)
 - [LightboxImage](interfaces/LightboxImage.md)
 - [StoryReaderProps](interfaces/StoryReaderProps.md)
 

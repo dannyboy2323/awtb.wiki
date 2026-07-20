@@ -8,13 +8,13 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [components/public/StoryPage.tsx:115](https://github.com/dannyboy2323/awtb/blob/d76f17427bcbf57e76f33049a61d35a9c3e1c953/components/public/StoryPage.tsx#L115)
+Defined in: [components/public/StoryPage.tsx:116](https://github.com/dannyboy2323/awtb/blob/7ee73c55d5f8d2d519d25f582aeee7c6db5fd41e/components/public/StoryPage.tsx#L116)
 
 ## Parameters
 
 ### \_\_namedParameters
 
-`StoryPageContentProps`
+[`StoryPageContentProps`](../interfaces/StoryPageContentProps.md)
 
 ## Returns
 

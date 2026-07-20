@@ -6,6 +6,10 @@
 
 # lib/email
 
+## Interfaces
+
+- [SendEmailOptions](interfaces/SendEmailOptions.md)
+
 ## Variables
 
 - [resend](variables/resend.md)

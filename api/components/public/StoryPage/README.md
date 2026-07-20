@@ -6,6 +6,10 @@
 
 # components/public/StoryPage
 
+## Interfaces
+
+- [StoryPageContentProps](interfaces/StoryPageContentProps.md)
+
 ## Functions
 
 - [default](functions/default.md)

@@ -6,6 +6,10 @@
 
 # components/public/DeskHero
 
+## Interfaces
+
+- [DeskHeroProps](interfaces/DeskHeroProps.md)
+
 ## Functions
 
 - [default](functions/default.md)
