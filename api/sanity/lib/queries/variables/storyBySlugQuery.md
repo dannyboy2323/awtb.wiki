@@ -8,7 +8,7 @@
 
 > `const` **storyBySlugQuery**: "\n  \*\[\_type == \"story\" && slug.current == $slug\]\[0\] \{\n    \_id,\n    title,\n    slug,\n    publishedAt,\n    \"coverImage\": coverImage \{\n      alt,\n      \"asset\": asset-\> \{\n        \_id,\n        url,\n        metadata \{ dimensions \{ width, height \} \}\n      \}\n    \},\n    \"coverImagePortrait\": coverImagePortrait \{\n      alt,\n      \"asset\": asset-\> \{\n        \_id,\n        url,\n        metadata \{ dimensions \{ width, height \} \}\n      \}\n    \},\n    \"body\": body\[\] \{\n      ...,\n      \_type == \"panelImage\" =\> \{\n        ...,\n        \"image\": image \{\n          \"asset\": asset-\> \{\n            \_id,\n            url,\n            metadata \{ dimensions \{ width, height \} \}\n          \}\n        \}\n      \}\n    \}\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:153](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/sanity/lib/queries.ts#L153)
+Defined in: [sanity/lib/queries.ts:153](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/sanity/lib/queries.ts#L153)
 
 Story reader query — fetches a full story with all pages and panels.
 

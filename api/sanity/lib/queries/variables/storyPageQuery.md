@@ -8,6 +8,6 @@
 
 > `const` **storyPageQuery**: "\n  \*\[\_type == \"story\" && slug.current == $slug\]\[0\] \{\n    title,\n    \"page\": pages\[$pageIndex\] \{\n      panels\[\] \{\n        image,\n        alt,\n        caption\n      \},\n      prose\n    \},\n    \"pageCount\": count(pages)\n  \}\n"
 
-Defined in: [sanity/lib/queries.ts:112](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/sanity/lib/queries.ts#L112)
+Defined in: [sanity/lib/queries.ts:112](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/sanity/lib/queries.ts#L112)
 
 Single story page — panels and prose

@@ -8,6 +8,6 @@
 
 > `const` **projectId**: `string`
 
-Defined in: [sanity/lib/api.ts:21](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/sanity/lib/api.ts#L21)
+Defined in: [sanity/lib/api.ts:21](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/sanity/lib/api.ts#L21)
 
 Sanity project identifier used by application and Studio clients.

@@ -8,7 +8,7 @@
 
 > **linkResolver**(`link`): `string` \| `null`
 
-Defined in: [sanity/lib/utils.ts:36](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/sanity/lib/utils.ts#L36)
+Defined in: [sanity/lib/utils.ts:36](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/sanity/lib/utils.ts#L36)
 
 Resolve a `link` object to a URL path.
 

@@ -6,7 +6,7 @@
 
 # Interface: Story
 
-Defined in: [components/public/PostcardGrid.tsx:7](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/components/public/PostcardGrid.tsx#L7)
+Defined in: [components/public/PostcardGrid.tsx:7](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/components/public/PostcardGrid.tsx#L7)
 
 Minimal published story data rendered by the postcard grid.
 
@@ -16,7 +16,7 @@ Minimal published story data rendered by the postcard grid.
 
 > **\_id**: `string`
 
-Defined in: [components/public/PostcardGrid.tsx:8](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/components/public/PostcardGrid.tsx#L8)
+Defined in: [components/public/PostcardGrid.tsx:8](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/components/public/PostcardGrid.tsx#L8)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [components/public/PostcardGrid.tsx:8](https://github.com/dannyboy23
 
 > **postcard**: \{ `alt?`: `string`; `asset?`: `unknown`; \} \| `null`
 
-Defined in: [components/public/PostcardGrid.tsx:11](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/components/public/PostcardGrid.tsx#L11)
+Defined in: [components/public/PostcardGrid.tsx:11](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/components/public/PostcardGrid.tsx#L11)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [components/public/PostcardGrid.tsx:11](https://github.com/dannyboy2
 
 > **slug**: `string`
 
-Defined in: [components/public/PostcardGrid.tsx:10](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/components/public/PostcardGrid.tsx#L10)
+Defined in: [components/public/PostcardGrid.tsx:10](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/components/public/PostcardGrid.tsx#L10)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [components/public/PostcardGrid.tsx:10](https://github.com/dannyboy2
 
 > **title**: `string`
 
-Defined in: [components/public/PostcardGrid.tsx:9](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/components/public/PostcardGrid.tsx#L9)
+Defined in: [components/public/PostcardGrid.tsx:9](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/components/public/PostcardGrid.tsx#L9)

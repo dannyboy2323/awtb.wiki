@@ -6,7 +6,7 @@
 
 # Interface: ShareLinkDestination
 
-Defined in: [lib/share.ts:2](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/share.ts#L2)
+Defined in: [lib/share.ts:2](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/lib/share.ts#L2)
 
 Link destination rendered in the desktop share widget.
 
@@ -16,7 +16,7 @@ Link destination rendered in the desktop share widget.
 
 > **href**: `string`
 
-Defined in: [lib/share.ts:6](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/share.ts#L6)
+Defined in: [lib/share.ts:6](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/lib/share.ts#L6)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [lib/share.ts:6](https://github.com/dannyboy2323/awtb/blob/ebb37b8f4
 
 > **id**: `string`
 
-Defined in: [lib/share.ts:3](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/share.ts#L3)
+Defined in: [lib/share.ts:3](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/lib/share.ts#L3)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [lib/share.ts:3](https://github.com/dannyboy2323/awtb/blob/ebb37b8f4
 
 > **kind**: `"link"`
 
-Defined in: [lib/share.ts:5](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/share.ts#L5)
+Defined in: [lib/share.ts:5](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/lib/share.ts#L5)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [lib/share.ts:5](https://github.com/dannyboy2323/awtb/blob/ebb37b8f4
 
 > **label**: `string`
 
-Defined in: [lib/share.ts:4](https://github.com/dannyboy2323/awtb/blob/ebb37b8f49519cc874a142df736f36f079d8ed6e/lib/share.ts#L4)
+Defined in: [lib/share.ts:4](https://github.com/dannyboy2323/awtb/blob/70f78890bdfb206dd0c86bb847ab7e0125382fca/lib/share.ts#L4)

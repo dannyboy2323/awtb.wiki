@@ -13,6 +13,7 @@
 - [components/public/DeskHero](components/public/DeskHero/README.md)
 - [components/public/FloatingNav](components/public/FloatingNav/README.md)
 - [components/public/PostcardGrid](components/public/PostcardGrid/README.md)
+- [components/public/StoryDrawer](components/public/StoryDrawer/README.md)
 - [components/public/StoryPage](components/public/StoryPage/README.md)
 - [components/public/StoryReader](components/public/StoryReader/README.md)
 - [lib/analytics](lib/analytics/README.md)
