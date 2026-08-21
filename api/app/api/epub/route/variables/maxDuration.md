@@ -8,6 +8,6 @@
 
 > `const` **maxDuration**: `60` = `60`
 
-Defined in: [app/api/epub/route.ts:26](https://github.com/dannyboy2323/awtb/blob/477b41dafa7c042fb86c5f265bfb3a3ca0dd5ae3/app/api/epub/route.ts#L26)
+Defined in: [app/api/epub/route.ts:26](https://github.com/dannyboy2323/awtb/blob/6029a51e221b528458bbebf16cde74e4c891fad5/app/api/epub/route.ts#L26)
 
 Maximum production time allowed for image download and EPUB assembly.
