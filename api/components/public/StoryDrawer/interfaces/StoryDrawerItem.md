@@ -6,7 +6,7 @@
 
 # Interface: StoryDrawerItem
 
-Defined in: [components/public/StoryDrawer.tsx:20](https://github.com/dannyboy2323/awtb/blob/6029a51e221b528458bbebf16cde74e4c891fad5/components/public/StoryDrawer.tsx#L20)
+Defined in: [components/public/StoryDrawer.tsx:20](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/StoryDrawer.tsx#L20)
 
 A published story rendered as a postcard inside the reader drawer.
 
@@ -16,7 +16,7 @@ A published story rendered as a postcard inside the reader drawer.
 
 > **postcardUrl**: `string`
 
-Defined in: [components/public/StoryDrawer.tsx:23](https://github.com/dannyboy2323/awtb/blob/6029a51e221b528458bbebf16cde74e4c891fad5/components/public/StoryDrawer.tsx#L23)
+Defined in: [components/public/StoryDrawer.tsx:23](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/StoryDrawer.tsx#L23)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [components/public/StoryDrawer.tsx:23](https://github.com/dannyboy23
 
 > **slug**: `string`
 
-Defined in: [components/public/StoryDrawer.tsx:21](https://github.com/dannyboy2323/awtb/blob/6029a51e221b528458bbebf16cde74e4c891fad5/components/public/StoryDrawer.tsx#L21)
+Defined in: [components/public/StoryDrawer.tsx:21](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/StoryDrawer.tsx#L21)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [components/public/StoryDrawer.tsx:21](https://github.com/dannyboy23
 
 > **title**: `string`
 
-Defined in: [components/public/StoryDrawer.tsx:22](https://github.com/dannyboy2323/awtb/blob/6029a51e221b528458bbebf16cde74e4c891fad5/components/public/StoryDrawer.tsx#L22)
+Defined in: [components/public/StoryDrawer.tsx:22](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/StoryDrawer.tsx#L22)

@@ -6,7 +6,7 @@
 
 # Interface: LightboxContextValue
 
-Defined in: [components/public/StoryReader.tsx:125](https://github.com/dannyboy2323/awtb/blob/6029a51e221b528458bbebf16cde74e4c891fad5/components/public/StoryReader.tsx#L125)
+Defined in: [components/public/StoryReader.tsx:125](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/StoryReader.tsx#L125)
 
 Public lightbox context contract consumed by nested panel renderers.
 
@@ -16,7 +16,7 @@ Public lightbox context contract consumed by nested panel renderers.
 
 > **openLightbox**: (`img`) => `void`
 
-Defined in: [components/public/StoryReader.tsx:126](https://github.com/dannyboy2323/awtb/blob/6029a51e221b528458bbebf16cde74e4c891fad5/components/public/StoryReader.tsx#L126)
+Defined in: [components/public/StoryReader.tsx:126](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/StoryReader.tsx#L126)
 
 #### Parameters
 

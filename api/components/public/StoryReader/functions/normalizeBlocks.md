@@ -8,7 +8,7 @@
 
 > **normalizeBlocks**(`blocks`): [`BodyBlock`](../type-aliases/BodyBlock.md)[]
 
-Defined in: [components/public/StoryReader.tsx:94](https://github.com/dannyboy2323/awtb/blob/6029a51e221b528458bbebf16cde74e4c891fad5/components/public/StoryReader.tsx#L94)
+Defined in: [components/public/StoryReader.tsx:94](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/StoryReader.tsx#L94)
 
 normalizeBlocks
 
