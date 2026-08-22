@@ -8,6 +8,6 @@
 
 > `const` **pagesSlugs**: "\n  \*\[\_type == \"page\" && defined(slug.current)\]\n  \{\"slug\": slug.current\}\n"
 
-Defined in: [sanity/lib/queries.ts:70](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/sanity/lib/queries.ts#L70)
+Defined in: [sanity/lib/queries.ts:70](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/sanity/lib/queries.ts#L70)
 
 Returns all published page slugs for static route generation.

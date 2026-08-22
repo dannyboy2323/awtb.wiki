@@ -6,7 +6,7 @@
 
 # Interface: PostcardGridStory
 
-Defined in: [components/public/PostcardGrid.tsx:25](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/PostcardGrid.tsx#L25)
+Defined in: [components/public/PostcardGrid.tsx:25](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/components/public/PostcardGrid.tsx#L25)
 
 Minimal published story data rendered by the postcard grid.
 
@@ -16,7 +16,7 @@ Minimal published story data rendered by the postcard grid.
 
 > **\_id**: `string`
 
-Defined in: [components/public/PostcardGrid.tsx:26](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/PostcardGrid.tsx#L26)
+Defined in: [components/public/PostcardGrid.tsx:26](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/components/public/PostcardGrid.tsx#L26)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [components/public/PostcardGrid.tsx:26](https://github.com/dannyboy2
 
 > **postcardAlt**: `string`
 
-Defined in: [components/public/PostcardGrid.tsx:30](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/PostcardGrid.tsx#L30)
+Defined in: [components/public/PostcardGrid.tsx:30](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/components/public/PostcardGrid.tsx#L30)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [components/public/PostcardGrid.tsx:30](https://github.com/dannyboy2
 
 > **postcardUrl**: `string`
 
-Defined in: [components/public/PostcardGrid.tsx:29](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/PostcardGrid.tsx#L29)
+Defined in: [components/public/PostcardGrid.tsx:29](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/components/public/PostcardGrid.tsx#L29)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [components/public/PostcardGrid.tsx:29](https://github.com/dannyboy2
 
 > **slug**: `string`
 
-Defined in: [components/public/PostcardGrid.tsx:28](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/PostcardGrid.tsx#L28)
+Defined in: [components/public/PostcardGrid.tsx:28](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/components/public/PostcardGrid.tsx#L28)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [components/public/PostcardGrid.tsx:28](https://github.com/dannyboy2
 
 > **title**: `string`
 
-Defined in: [components/public/PostcardGrid.tsx:27](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/PostcardGrid.tsx#L27)
+Defined in: [components/public/PostcardGrid.tsx:27](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/components/public/PostcardGrid.tsx#L27)

@@ -6,7 +6,7 @@
 
 # Interface: StoryPageContentProps
 
-Defined in: [components/public/StoryPage.tsx:22](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/StoryPage.tsx#L22)
+Defined in: [components/public/StoryPage.tsx:22](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/components/public/StoryPage.tsx#L22)
 
 Props for one story page's Portable Text content.
 
@@ -16,4 +16,4 @@ Props for one story page's Portable Text content.
 
 > **prose**: `unknown`
 
-Defined in: [components/public/StoryPage.tsx:23](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/StoryPage.tsx#L23)
+Defined in: [components/public/StoryPage.tsx:23](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/components/public/StoryPage.tsx#L23)
