@@ -8,7 +8,7 @@
 
 > **buildPostcardGridStories**(`stories`, `featuredSlug`): [`PostcardGridStory`](../interfaces/PostcardGridStory.md)[]
 
-Defined in: [components/public/PostcardGrid.tsx:39](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/PostcardGrid.tsx#L39)
+Defined in: [components/public/PostcardGrid.tsx:39](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/PostcardGrid.tsx#L39)
 
 Resolves publishable Sanity stories into optimized postcard presentation data.
 

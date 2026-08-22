@@ -6,7 +6,7 @@
 
 # Interface: PostcardGridStorySource
 
-Defined in: [components/public/PostcardGrid.tsx:14](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/PostcardGrid.tsx#L14)
+Defined in: [components/public/PostcardGrid.tsx:14](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/PostcardGrid.tsx#L14)
 
 Published Sanity story fields required to build a postcard-grid item.
 
@@ -16,7 +16,7 @@ Published Sanity story fields required to build a postcard-grid item.
 
 > **\_id**: `string`
 
-Defined in: [components/public/PostcardGrid.tsx:15](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/PostcardGrid.tsx#L15)
+Defined in: [components/public/PostcardGrid.tsx:15](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/PostcardGrid.tsx#L15)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [components/public/PostcardGrid.tsx:15](https://github.com/dannyboy2
 
 > `optional` **postcard?**: \{ `alt?`: `string` \| `null`; `asset?`: `unknown`; \} \| `null`
 
-Defined in: [components/public/PostcardGrid.tsx:18](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/PostcardGrid.tsx#L18)
+Defined in: [components/public/PostcardGrid.tsx:18](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/PostcardGrid.tsx#L18)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [components/public/PostcardGrid.tsx:18](https://github.com/dannyboy2
 
 > `optional` **slug?**: `string` \| `null`
 
-Defined in: [components/public/PostcardGrid.tsx:17](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/PostcardGrid.tsx#L17)
+Defined in: [components/public/PostcardGrid.tsx:17](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/PostcardGrid.tsx#L17)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [components/public/PostcardGrid.tsx:17](https://github.com/dannyboy2
 
 > `optional` **title?**: `string` \| `null`
 
-Defined in: [components/public/PostcardGrid.tsx:16](https://github.com/dannyboy2323/awtb/blob/6e0a48196eb53d61cf63ddeaab3b9366713f89fe/components/public/PostcardGrid.tsx#L16)
+Defined in: [components/public/PostcardGrid.tsx:16](https://github.com/dannyboy2323/awtb/blob/fd4bde2d2d61438bf5a9ad9347e8bd7c3e178d65/components/public/PostcardGrid.tsx#L16)
