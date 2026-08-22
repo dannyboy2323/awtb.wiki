@@ -6,7 +6,7 @@
 
 # Interface: StoryDrawerProps
 
-Defined in: [components/public/StoryDrawer.tsx:27](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/components/public/StoryDrawer.tsx#L27)
+Defined in: [components/public/StoryDrawer.tsx:27](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/components/public/StoryDrawer.tsx#L27)
 
 Props for the story-only postcard navigation drawer.
 
@@ -16,7 +16,7 @@ Props for the story-only postcard navigation drawer.
 
 > **currentSlug**: `string`
 
-Defined in: [components/public/StoryDrawer.tsx:28](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/components/public/StoryDrawer.tsx#L28)
+Defined in: [components/public/StoryDrawer.tsx:28](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/components/public/StoryDrawer.tsx#L28)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [components/public/StoryDrawer.tsx:28](https://github.com/dannyboy23
 
 > **stories**: [`StoryDrawerItem`](StoryDrawerItem.md)[]
 
-Defined in: [components/public/StoryDrawer.tsx:29](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/components/public/StoryDrawer.tsx#L29)
+Defined in: [components/public/StoryDrawer.tsx:29](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/components/public/StoryDrawer.tsx#L29)

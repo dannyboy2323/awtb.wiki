@@ -8,7 +8,7 @@
 
 > **createStoryEpub**(`story`, `dependencies?`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [lib/epub.ts:247](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/epub.ts#L247)
+Defined in: [lib/epub.ts:247](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/epub.ts#L247)
 
 Builds a standards-compliant EPUB 3 archive with offline story text and images.
 

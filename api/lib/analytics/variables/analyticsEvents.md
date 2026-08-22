@@ -8,7 +8,7 @@
 
 > `const` **analyticsEvents**: `object`
 
-Defined in: [lib/analytics.ts:7](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/analytics.ts#L7)
+Defined in: [lib/analytics.ts:7](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/analytics.ts#L7)
 
 Stable semantic event names used by the browser analytics boundary.
 
@@ -88,6 +88,10 @@ name. Dynamic context belongs in PostHog's event properties.
 ### shareOpened
 
 > `readonly` **shareOpened**: `"share_opened"` = `'share_opened'`
+
+### socialProfileOpened
+
+> `readonly` **socialProfileOpened**: `"social_profile_opened"` = `'social_profile_opened'`
 
 ### storyDrawerOpened
 

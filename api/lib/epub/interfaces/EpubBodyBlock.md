@@ -6,7 +6,7 @@
 
 # Interface: EpubBodyBlock
 
-Defined in: [lib/epub.ts:11](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/epub.ts#L11)
+Defined in: [lib/epub.ts:11](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/epub.ts#L11)
 
 Portable Text block shape required by the EPUB renderer.
 
@@ -16,7 +16,7 @@ Portable Text block shape required by the EPUB renderer.
 
 > `optional` **\_type?**: `string`
 
-Defined in: [lib/epub.ts:12](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/epub.ts#L12)
+Defined in: [lib/epub.ts:12](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/epub.ts#L12)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [lib/epub.ts:12](https://github.com/dannyboy2323/awtb/blob/2681f71ed
 
 > `optional` **alt?**: `string` \| `null`
 
-Defined in: [lib/epub.ts:15](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/epub.ts#L15)
+Defined in: [lib/epub.ts:15](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/epub.ts#L15)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [lib/epub.ts:15](https://github.com/dannyboy2323/awtb/blob/2681f71ed
 
 > `optional` **caption?**: `string` \| `null`
 
-Defined in: [lib/epub.ts:16](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/epub.ts#L16)
+Defined in: [lib/epub.ts:16](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/epub.ts#L16)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [lib/epub.ts:16](https://github.com/dannyboy2323/awtb/blob/2681f71ed
 
 > `optional` **children?**: `object`[]
 
-Defined in: [lib/epub.ts:14](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/epub.ts#L14)
+Defined in: [lib/epub.ts:14](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/epub.ts#L14)
 
 #### text?
 
@@ -52,7 +52,7 @@ Defined in: [lib/epub.ts:14](https://github.com/dannyboy2323/awtb/blob/2681f71ed
 
 > `optional` **image?**: \{ `asset?`: \{ `url?`: `string` \| `null`; \} \| `null`; \} \| `null`
 
-Defined in: [lib/epub.ts:17](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/epub.ts#L17)
+Defined in: [lib/epub.ts:17](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/epub.ts#L17)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [lib/epub.ts:17](https://github.com/dannyboy2323/awtb/blob/2681f71ed
 
 > `optional` **style?**: `string`
 
-Defined in: [lib/epub.ts:13](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/epub.ts#L13)
+Defined in: [lib/epub.ts:13](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/epub.ts#L13)

@@ -8,7 +8,7 @@
 
 > **urlForImage**(`source`): `ImageUrlBuilder`
 
-Defined in: [sanity/lib/utils.ts:13](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/sanity/lib/utils.ts#L13)
+Defined in: [sanity/lib/utils.ts:13](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/sanity/lib/utils.ts#L13)
 
 Creates a configured Sanity image URL builder for an image source.
 

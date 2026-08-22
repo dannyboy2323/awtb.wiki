@@ -8,7 +8,7 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [components/public/PostcardGrid.tsx:63](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/components/public/PostcardGrid.tsx#L63)
+Defined in: [components/public/PostcardGrid.tsx:63](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/components/public/PostcardGrid.tsx#L63)
 
 Renders each published story as a linked, responsive postcard image.
 

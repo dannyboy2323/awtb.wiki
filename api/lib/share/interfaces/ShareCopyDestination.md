@@ -6,7 +6,7 @@
 
 # Interface: ShareCopyDestination
 
-Defined in: [lib/share.ts:10](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/share.ts#L10)
+Defined in: [lib/share.ts:10](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/share.ts#L10)
 
 Clipboard action rendered in the desktop share widget.
 
@@ -16,7 +16,7 @@ Clipboard action rendered in the desktop share widget.
 
 > **id**: `string`
 
-Defined in: [lib/share.ts:11](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/share.ts#L11)
+Defined in: [lib/share.ts:11](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/share.ts#L11)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [lib/share.ts:11](https://github.com/dannyboy2323/awtb/blob/2681f71e
 
 > **kind**: `"copy"`
 
-Defined in: [lib/share.ts:13](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/share.ts#L13)
+Defined in: [lib/share.ts:13](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/share.ts#L13)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [lib/share.ts:13](https://github.com/dannyboy2323/awtb/blob/2681f71e
 
 > **label**: `string`
 
-Defined in: [lib/share.ts:12](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/share.ts#L12)
+Defined in: [lib/share.ts:12](https://github.com/dannyboy2323/awtb/blob/5965aba434ba9e8e8d97a25a70e0621e3379ee36/lib/share.ts#L12)
