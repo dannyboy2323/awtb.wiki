@@ -8,7 +8,7 @@
 
 > `const` **description**: `object`[]
 
-Defined in: [sanity/lib/demo.ts:21](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/sanity/lib/demo.ts#L21)
+Defined in: [sanity/lib/demo.ts:21](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/sanity/lib/demo.ts#L21)
 
 Fallback site description as a Portable Text block array (matches the shape
 of the Sanity `settings.description` field so `toPlainText` can consume it).

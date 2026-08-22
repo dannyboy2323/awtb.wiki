@@ -6,7 +6,7 @@
 
 # Interface: SharePrintDestination
 
-Defined in: [lib/share.ts:17](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/lib/share.ts#L17)
+Defined in: [lib/share.ts:17](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/share.ts#L17)
 
 Print action rendered in the desktop share widget.
 
@@ -16,7 +16,7 @@ Print action rendered in the desktop share widget.
 
 > **id**: `string`
 
-Defined in: [lib/share.ts:18](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/lib/share.ts#L18)
+Defined in: [lib/share.ts:18](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/share.ts#L18)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [lib/share.ts:18](https://github.com/dannyboy2323/awtb/blob/b9cb2eeb
 
 > **kind**: `"print"`
 
-Defined in: [lib/share.ts:20](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/lib/share.ts#L20)
+Defined in: [lib/share.ts:20](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/share.ts#L20)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [lib/share.ts:20](https://github.com/dannyboy2323/awtb/blob/b9cb2eeb
 
 > **label**: `string`
 
-Defined in: [lib/share.ts:19](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/lib/share.ts#L19)
+Defined in: [lib/share.ts:19](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/share.ts#L19)

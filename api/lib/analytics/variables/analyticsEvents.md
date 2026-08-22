@@ -8,7 +8,7 @@
 
 > `const` **analyticsEvents**: `object`
 
-Defined in: [lib/analytics.ts:7](https://github.com/dannyboy2323/awtb/blob/b9cb2eebf328dd2560810a1d060720855f4cdc6e/lib/analytics.ts#L7)
+Defined in: [lib/analytics.ts:7](https://github.com/dannyboy2323/awtb/blob/2681f71edb358fde2a1da7193d38e350c6e4ce01/lib/analytics.ts#L7)
 
 Stable semantic event names used by the browser analytics boundary.
 
